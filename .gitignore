@@ -29,6 +29,28 @@ __pycache__/
 *.7z
 project-tech-report/
 
+# 交付包（2026-08-23 起按用户指示入 Git 备份；图片与 RGB_dataset 字节一致由 Git 内容寻址去重；
+# 发送合作方时仍按数据要求 v1 §5 单独打 zip 传输）
+
+# 骨干权重缓存（.pth/.safetensors 超 100MB 限制，README 已附下载方式）
+dinov3_dual/model_cache/
+
+# 第三方下载数据（ycb_rgbd 原始图、cornell，README 已附链接，脚本可重建）
+datasets/ycb_rgbd/test/
+datasets/ycb_rgbd/pairs/
+datasets/cornell_grasping/
+
+# 采集与运行日志
+*.log
+*.err
+
+# 文献挖掘临时抓取物（网页快照/文本转储，审计结论已提炼为正式md）
+数据采集准备/_lit_tmp/
+
+# 改表前的本地备份
+*.bak
+*.bak_*
+
 # SigLIP 嵌入缓存与实验中间产物（可由脚本重建）
 /media/
 features/

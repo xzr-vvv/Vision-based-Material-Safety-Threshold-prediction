@@ -1,181 +1,343 @@
-﻿object_id,object_family_id,object_name,material_class,mass_kg,dimensions_m,fragile_flag,deformable_flag,source,f_min_value,f_min_unit,f_min_semantics,force_total_or_single,measurement_protocol,trial_count,trial_values,selected_value,gripper_model,sensor_model,calibration_id,notes
-FRA001,glass_cup,玻璃水杯(厚壁直筒),玻璃,,,1,0,超市/家里,,,,,,,,,,,,"深度易空洞,两种光照"
-FRA002,glass_cup,玻璃水杯(薄壁),玻璃,,,1,0,超市,,,,,,,,,,,,"薄壁,避免强反光"
-FRA003,glass_stemware,红酒杯(高脚),玻璃,,,1,0,超市/家里,,,,,,,,,,,,"杯壁极薄,柄细易断"
-FRA004,glass_tableware,玻璃茶壶(带滤芯),玻璃,,,1,0,淘宝,,,,,,,,,,,,
-FRA005,glass_bottle,玻璃汽水瓶(空),玻璃,,,1,0,超市(喝完留瓶),,,,,,,,,,,,买饮料送采集物
-FRA006,glass_bottle,"玻璃蜂蜜罐(空,带盖)",玻璃,,,1,0,超市,,,,,,,,,,,,蜂蜜吃完即得
-FRA007,glass_decor,玻璃花瓶(小号),玻璃,,,1,0,淘宝,,,,,,,,,,,,
-FRA008,glass_decor,玻璃相框(小),玻璃/木,,,1,0,家里/淘宝,,,,,,,,,,,,
-FRA009,glass_decor,玻璃圣诞彩球,玻璃(薄壳),,,1,0,淘宝(节前),,,,,,,,,,,,"极薄壳,节令品提前买"
-FRA010,ceramic_cup,陶瓷马克杯,陶瓷,,,1,0,家里/超市,,,,,,,,,,,,
-FRA011,ceramic_cup,陶瓷茶杯(薄壁),陶瓷,,,1,0,家里,,,,,,,,,,,,
-FRA012,ceramic_bowl,陶瓷饭碗,陶瓷,,,1,0,家里,,,,,,,,,,,,
-FRA013,ceramic_bowl,瓷盘(小菜盘),陶瓷,,,1,0,家里,,,,,,,,,,,,
-FRA014,ceramic_decor,陶瓷小摆件(动物),陶瓷,,,1,0,淘宝,,,,,,,,,,,,
-FRA015,ceramic_decor,陶瓷存钱罐,陶瓷,,,1,0,淘宝,,,,,,,,,,,,
-FRA016,thin_wall_paper,纸杯(单个),纸,,,1,0,超市(整袋),,,,,,,,,,,,对齐ExpForce易碎
-FRA017,thin_wall_metal,空易拉罐(铝),金属薄壁,,,1,0,超市(喝完留罐),,,,,,,,,,,,易瘪不可恢复
-FRA018,thin_wall_plastic,乒乓球,塑料薄壳,,,1,0,文具/超市,,,,,,,,,,,,瘪后不可恢复
-FRA019,brittle_snack,袋装整片薯片(未开封),食品,,,1,0,超市,,,,,,,,,,,,选整片不碎的品相
-FRA020,brittle_snack,薄脆饼干(盒装),食品,,,1,0,超市,,,,,,,,,,,,
-FRA021,brittle_snack,蛋卷(罐装),食品,,,1,0,超市,,,,,,,,,,,,
-FRA022,brittle_snack,干脆面(整块未捏碎),食品,,,1,0,超市,,,,,,,,,,,,
-FRA023,brittle_snack,蛋挞(带托),食品,,,1,0,烘焙店,,,,,,,,,,,,当天买当天拍
-FRA024,egg,生鸡蛋,蛋壳,,,1,0,超市,,,,,,,,,,,,标志物;测力垫托
-FRA025,egg,皮蛋,蛋壳,,,1,0,超市,,,,,,,,,,,,
-FRA026,natural_brittle,薄壳核桃(带壳),天然壳,,,1,0,超市,,,,,,,,,,,,
-FRA027,natural_brittle,挂面(整束竖放),面制品,,,1,0,超市,,,,,,,,,,,,
-FRA028,brittle_stationery,粉笔(整盒),石膏,,,1,0,文具,,,,,,,,,,,,
-FRA029,brittle_stationery,蜡烛(柱状),蜡,,,1,0,超市/淘宝,,,,,,,,,,,,
-FRA030,brittle_stationery,石膏小摆件,石膏,,,1,0,淘宝,,,,,,,,,,,,
-FRA031,glass_cup,玻璃咖啡杯(双层),玻璃,,,1,0,超市,,,,,,,,,,,,
-FRA032,glass_bottle,"玻璃酱菜瓶(空,带盖)",玻璃,,,1,0,超市,,,,,,,,,,,,
-FRA033,glass_decor,玻璃烛台,玻璃,,,1,0,淘宝,,,,,,,,,,,,
-FRA034,ceramic_cup,陶瓷咖啡杯带碟,陶瓷,,,1,0,家里,,,,,,,,,,,,
-FRA035,ceramic_bowl,陶瓷汤碗(大),陶瓷,,,1,0,家里,,,,,,,,,,,,
-FRA036,ceramic_bowl,瓷碟(酱油碟),陶瓷,,,1,0,家里,,,,,,,,,,,,
-FRA037,ceramic_tableware,陶瓷勺(大汤勺),陶瓷,,,1,0,家里,,,,,,,,,,,,
-FRA038,ceramic_decor,瓷娃娃摆件,陶瓷,,,1,0,淘宝,,,,,,,,,,,,
-FRA039,thin_wall_plastic,薄壁塑料杯(一次性),塑料薄壁,,,1,0,超市,,,,,,,,,,,,
-FRA040,thin_wall_plastic,"透明蛋盒(空,装6蛋)",塑料薄壁,,,1,0,超市(留盒),,,,,,,,,,,,买蛋送盒
-FRA041,brittle_snack,曲奇饼干(盒装),食品,,,1,0,超市,,,,,,,,,,,,
-FRA042,brittle_snack,威化饼(条装),食品,,,1,0,超市,,,,,,,,,,,,
-FRA043,brittle_snack,锅巴(袋装),食品,,,1,0,超市,,,,,,,,,,,,
-FRA044,brittle_snack,沙琪玛,食品,,,1,0,超市,,,,,,,,,,,,
-FRA045,brittle_snack,传统五仁月饼,食品,,,1,0,超市(中秋前),,,,,,,,,,,,节令品提前买
-FRA046,brittle_snack,麻花,食品,,,1,0,超市,,,,,,,,,,,,
-FRA047,brittle_snack,桃酥,食品,,,1,0,超市,,,,,,,,,,,,
-FRA048,brittle_snack,Pocky饼干棒(盒装),食品,,,1,0,超市,,,,,,,,,,,,
-FRA049,brittle_snack,米花糖/米通,食品,,,1,0,超市,,,,,,,,,,,,
-FRA050,brittle_snack,硬糖(大块薄荷糖),食品,,,1,0,超市,,,,,,,,,,,,
-FRA051,egg,咸鸭蛋(生),蛋壳,,,1,0,超市,,,,,,,,,,,,
-FRA052,natural_brittle,干辣椒(整条扎把),干制蔬菜,,,1,0,超市/菜市场,,,,,,,,,,,,
-FRA053,natural_brittle,干香菇(整朵),干菌,,,1,0,超市,,,,,,,,,,,,
-FRA054,natural_brittle,粉丝(整捆),淀粉丝,,,1,0,超市,,,,,,,,,,,,
-FRA055,natural_brittle,干花(一支),干燥植物,,,1,0,淘宝/花店,,,,,,,,,,,,
-FRA056,egg,空蛋壳(掏空完整),蛋壳,,,1,0,自制,,,,,,,,,,,,生蛋敲小孔吹出内容物
-FRA057,brittle_stationery,蜡笔/油画棒(盒),蜡,,,1,0,文具,,,,,,,,,,,,
-FRA058,ceramic_tableware,陶瓷筷子架,陶瓷,,,1,0,淘宝,,,,,,,,,,,,
-FRA059,brittle_stationery,薄瓷片/瓷砖样品,陶瓷,,,1,0,淘宝/建材,,,,,,,,,,,,
-FRA060,glass_decor,玻璃弹珠(整罐),玻璃,,,1,0,淘宝/文具,,,,,,,,,,,,
-SOF001,fruit,香蕉,水果,,,0,1,超市,,,,,,,,,,,,对齐ExpForce柔性
-SOF002,fruit,橙子,水果,,,0,1,超市,,,,,,,,,,,,
-SOF003,fruit,番茄,水果,,,0,1,超市,,,,,,,,,,,,
-SOF004,fruit,草莓,水果,,,0,1,超市,,,,,,,,,,,,选硬挺品相
-SOF005,fruit,葡萄(整串),水果,,,0,1,超市,,,,,,,,,,,,
-SOF006,fruit,猕猴桃,水果,,,0,1,超市,,,,,,,,,,,,
-SOF007,fruit,牛油果,水果,,,0,1,超市,,,,,,,,,,,,
-SOF008,fruit,柠檬,水果,,,0,1,超市,,,,,,,,,,,,
-SOF009,fruit,圣女果,水果,,,0,1,超市,,,,,,,,,,,,
-SOF010,fruit,桃子,水果,,,0,1,超市,,,,,,,,,,,,
-SOF011,vegetable,生玉米,蔬菜,,,0,1,超市/菜市场,,,,,,,,,,,,
-SOF012,vegetable,西兰花,蔬菜,,,0,1,超市,,,,,,,,,,,,
-SOF013,vegetable,青椒,蔬菜,,,0,1,超市,,,,,,,,,,,,
-SOF014,vegetable,生蘑菇(整朵),菌菇,,,0,1,超市,,,,,,,,,,,,
-SOF015,bakery,吐司面包(整条),烘焙面点,,,0,1,超市,,,,,,,,,,,,
-SOF016,bakery,贝果,烘焙面点,,,0,1,烘焙店,,,,,,,,,,,,
-SOF017,bakery,纸杯蛋糕,烘焙面点,,,0,1,烘焙店,,,,,,,,,,,,
-SOF018,bakery,馒头,主食,,,0,1,超市/主食店,,,,,,,,,,,,
-SOF019,bakery,麻薯,烘焙面点,,,0,1,超市,,,,,,,,,,,,
-SOF020,fabric,毛巾(叠好),织物,,,0,1,家里,,,,,,,,,,,,
-SOF021,fabric,袜子(卷好),织物,,,0,1,家里,,,,,,,,,,,,
-SOF022,fabric,T恤(叠好),织物,,,0,1,家里,,,,,,,,,,,,
-SOF023,plush,毛绒玩具(小),毛绒,,,0,1,家里,,,,,,,,,,,,
-SOF024,soft_daily,海绵(洗碗),聚氨酯泡沫,,,0,1,超市,,,,,,,,,,,,
-SOF025,soft_daily,记忆海绵块,记忆棉,,,0,1,淘宝,,,,,,,,,,,,
-SOF026,soft_daily,应力球,TPR,,,0,1,淘宝,,,,,,,,,,,,
-SOF027,soft_daily,充气气球(充好),橡胶膜,,,0,1,淘宝,,,,,,,,,,,,
-SOF028,soft_daily,超轻黏土(整块),黏土,,,0,1,文具,,,,,,,,,,,,
-SOF029,soft_daily,空矿泉水瓶(拧盖),塑料薄壁,,,0,1,家里(喝完留瓶),,,,,,,,,,,,易瘪可部分回弹
-SOF030,soft_food,棉花糖,糖/明胶,,,0,1,超市,,,,,,,,,,,,
-SOF031,fruit,梨,水果,,,0,1,超市,,,,,,,,,,,,
-SOF032,fruit,柿子,水果,,,0,1,超市(秋季),,,,,,,,,,,,节令品
-SOF033,vegetable,茄子,蔬菜,,,0,1,超市,,,,,,,,,,,,
-SOF034,vegetable,黄瓜,蔬菜,,,0,1,超市,,,,,,,,,,,,
-SOF035,vegetable,生姜,蔬菜,,,0,1,超市,,,,,,,,,,,,
-SOF036,vegetable,生菜(整颗),蔬菜,,,0,1,超市,,,,,,,,,,,,
-SOF037,bakery,面包片,烘焙面点,,,0,1,超市,,,,,,,,,,,,
-SOF038,bakery,甜甜圈,烘焙面点,,,0,1,烘焙店,,,,,,,,,,,,
-SOF039,bakery,包子,主食,,,0,1,主食店,,,,,,,,,,,,
-SOF040,bakery,汉堡胚,烘焙面点,,,0,1,烘焙店,,,,,,,,,,,,
-SOF041,bakery,司康,烘焙面点,,,0,1,烘焙店,,,,,,,,,,,,
-SOF042,fabric,毛线帽,织物,,,0,1,家里,,,,,,,,,,,,
-SOF043,fabric,围巾(卷好),织物,,,0,1,家里,,,,,,,,,,,,
-SOF044,fabric,手套(棉),织物,,,0,1,家里,,,,,,,,,,,,
-SOF045,plush,绒球钥匙扣,毛绒,,,0,1,家里/淘宝,,,,,,,,,,,,
-SOF046,fabric,布笔袋(空),织物,,,0,1,家里/文具,,,,,,,,,,,,
-SOF047,fabric,抹布(叠好),织物,,,0,1,家里,,,,,,,,,,,,
-SOF048,soft_daily,洗碗布,无纺布,,,0,1,超市,,,,,,,,,,,,
-SOF049,soft_daily,橡胶球,橡胶,,,0,1,淘宝,,,,,,,,,,,,
-SOF050,soft_daily,EVA泡沫块,EVA泡棉,,,0,1,淘宝,,,,,,,,,,,,
-SOF051,soft_daily,硅胶铲,硅胶,,,0,1,家里/超市,,,,,,,,,,,,
-SOF052,soft_food,果冻杯,明胶,,,0,1,超市,,,,,,,,,,,,
-SOF053,soft_food,软糖(袋装),明胶,,,0,1,超市,,,,,,,,,,,,
-SOF054,soft_food,奶酪块,奶酪,,,0,1,超市,,,,,,,,,,,,
-SOF055,soft_food,火腿肠,肉制品,,,0,1,超市,,,,,,,,,,,,
-SOF056,soft_food,鱼丸(生),鱼糜,,,0,1,超市,,,,,,,,,,,,
-SOF057,soft_food,老豆腐,豆制品,,,0,1,超市,,,,,,,,,,,,
-SOF058,soft_food,嫩豆腐,豆制品,,,0,1,超市,,,,,,,,,,,,边界:极软即碎
-SOF059,soft_food,年糕块,米制品,,,0,1,超市,,,,,,,,,,,,
-SOF060,soft_food,软面包棒,烘焙面点,,,0,1,烘焙店,,,,,,,,,,,,
-RIG001,bottle_can,易拉罐(满),金属,,,0,0,超市,,,,,,,,,,,,拍完可喝
-RIG002,bottle_can,瓶装水(满),塑料,,,0,0,超市/家里,,,,,,,,,,,,
-RIG003,bottle_can,不锈钢保温杯,不锈钢,,,0,0,家里,,,,,,,,,,,,
-RIG004,bottle_can,洗发水瓶(满),硬塑料,,,0,0,家里,,,,,,,,,,,,
-RIG005,bottle_can,午餐肉罐头,金属,,,0,0,超市,,,,,,,,,,,,拍完可吃
-RIG006,bottle_can,咖啡罐(铁),金属,,,0,0,超市,,,,,,,,,,,,
-RIG007,bottle_can,茶叶铁罐,金属,,,0,0,家里/超市,,,,,,,,,,,,
-RIG008,bottle_can,薯片罐(未开封),硬纸,,,0,0,超市,,,,,,,,,,,,对齐ExpForce刚体
-RIG009,tetra,"牛奶盒(1L,满)",复合纸,,,0,0,超市,,,,,,,,,,,,
-RIG010,tool,扳手,金属,,,0,0,家里/淘宝,,,,,,,,,,,,
-RIG011,tool,螺丝刀,金属,,,0,0,家里,,,,,,,,,,,,
-RIG012,tool,剪刀(合拢),金属,,,0,0,家里,,,,,,,,,,,,
-RIG013,tool,胶带卷,塑料/胶,,,0,0,家里/文具,,,,,,,,,,,,
-RIG014,tool,订书机,塑料/金属,,,0,0,家里/文具,,,,,,,,,,,,
-RIG015,electronics,手机,电子,,,0,0,家里,,,,,,,,,,,,
-RIG016,electronics,充电宝,电子,,,0,0,家里,,,,,,,,,,,,
-RIG017,electronics,遥控器,电子,,,0,0,家里,,,,,,,,,,,,
-RIG018,electronics,鼠标,电子,,,0,0,家里,,,,,,,,,,,,
-RIG019,stationery,平装书,纸,,,0,0,家里,,,,,,,,,,,,
-RIG020,stationery,硬面笔记本,纸,,,0,0,家里,,,,,,,,,,,,
-RIG021,stationery,魔方,塑料,,,0,0,家里/文具,,,,,,,,,,,,
-RIG022,food_packaged,泡面桶(未开封),纸/塑料,,,0,0,超市,,,,,,,,,,,,
-RIG023,bottle_can,可乐瓶(满),塑料,,,0,0,超市,,,,,,,,,,,,
-RIG024,bottle_can,硬塑料运动壶,硬塑料,,,0,0,家里,,,,,,,,,,,,
-RIG025,bottle_can,喷雾瓶,硬塑料,,,0,0,家里,,,,,,,,,,,,
-RIG026,bottle_can,饼干铁盒(空),金属,,,0,0,超市(吃完留盒),,,,,,,,,,,,
-RIG027,tetra,利乐果汁盒(1L),复合纸,,,0,0,超市,,,,,,,,,,,,
-RIG028,tetra,豆浆盒(1L),复合纸,,,0,0,超市,,,,,,,,,,,,
-RIG029,tool,锤子,金属,,,0,0,家里/淘宝,,,,,,,,,,,,
-RIG030,tool,卷尺,金属/塑料,,,0,0,家里/文具,,,,,,,,,,,,
-RIG031,tool,钳子,金属,,,0,0,家里,,,,,,,,,,,,
-RIG032,tool,美工刀,塑料/金属,,,0,0,文具,,,,,,,,,,,,
-RIG033,electronics,计算器,电子,,,0,0,家里,,,,,,,,,,,,
-RIG034,electronics,闹钟,电子,,,0,0,家里,,,,,,,,,,,,
-RIG035,electronics,手电筒,金属,,,0,0,家里,,,,,,,,,,,,
-RIG036,electronics,车钥匙,电子,,,0,0,家里,,,,,,,,,,,,
-RIG037,electronics,移动硬盘,电子,,,0,0,家里,,,,,,,,,,,,
-RIG038,stationery,直尺,塑料,,,0,0,家里/文具,,,,,,,,,,,,
-RIG039,stationery,胶棒,塑料,,,0,0,文具,,,,,,,,,,,,
-RIG040,stationery,水彩笔(整盒),塑料,,,0,0,文具,,,,,,,,,,,,
-RIG041,stationery,橡皮/镇纸,橡胶,,,0,0,文具,,,,,,,,,,,,
-RIG042,stationery,卷笔刀,塑料/金属,,,0,0,文具,,,,,,,,,,,,
-RIG043,daily_rigid,眼镜盒,皮革/塑料,,,0,0,家里,,,,,,,,,,,,
-RIG044,daily_rigid,剃须刀,塑料/金属,,,0,0,家里,,,,,,,,,,,,
-RIG045,daily_rigid,润唇膏,塑料,,,0,0,家里/超市,,,,,,,,,,,,
-RIG046,daily_rigid,5号电池(两节),金属,,,0,0,超市,,,,,,,,,,,,
-RIG047,daily_rigid,硬壳钱包(空),皮革,,,0,0,家里,,,,,,,,,,,,
-RIG048,daily_rigid,皮带(卷好),皮革,,,0,0,家里,,,,,,,,,,,,
-RIG049,daily_rigid,折叠伞(卷好),织物/金属,,,0,0,家里,,,,,,,,,,,,
-RIG050,daily_rigid,"塑料收纳盒(小,硬)",硬塑料,,,0,0,家里,,,,,,,,,,,,
-RIG051,daily_rigid,小哑铃(1kg),金属,,,0,0,淘宝,,,,,,,,,,,,
-RIG052,daily_rigid,"保鲜盒(硬塑料,空)",硬塑料,,,0,0,家里/超市,,,,,,,,,,,,
-RIG053,daily_rigid,不锈钢饭盒(空),不锈钢,,,0,0,家里,,,,,,,,,,,,
-RIG054,food_packaged,硬塑料调料瓶,硬塑料,,,0,0,超市,,,,,,,,,,,,
-RIG055,food_packaged,方糖盒,纸,,,0,0,超市,,,,,,,,,,,,
-RIG056,food_packaged,巧克力铁盒,金属,,,0,0,超市,,,,,,,,,,,,
-RIG057,food_packaged,谷物早餐盒,纸/塑料,,,0,0,超市,,,,,,,,,,,,
-RIG058,food_packaged,罐装八宝粥,金属,,,0,0,超市,,,,,,,,,,,,
-RIG059,food_packaged,挂耳咖啡盒,纸,,,0,0,超市,,,,,,,,,,,,
-RIG060,food_packaged,奶粉罐(小),金属,,,0,0,超市,,,,,,,,,,,,
+﻿object_id,object_family_id,object_name,material_class,mass_kg,dimensions_m,fragile_flag,deformable_flag,leaf_class,source,f_min_value,f_min_unit,f_min_semantics,force_total_or_single,measurement_protocol,trial_count,trial_values,selected_value,gripper_model,sensor_model,calibration_id,notes
+FRA001,glass_cup,玻璃水杯(厚壁直筒),玻璃,,,1,0,重脆,超市/家里,1.5,N,,total,同型转移(玻璃杯): 来源ExpForce E116(Glass tumbler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"深度易空洞,两种光照"
+FRA002,glass_cup,玻璃水杯(薄壁),玻璃,,,1,0,重脆,超市,1.5,N,,total,同型转移(玻璃杯): 来源ExpForce E116(Glass tumbler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"薄壁,避免强反光"
+FRA003,glass_stemware,红酒杯(高脚),玻璃,,,1,0,重脆,超市/家里,1.0,N,,total,同型转移(红酒杯): 来源ExpForce E119(Wine glass),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"杯壁极薄,柄细易断"
+FRA004,glass_tableware,玻璃茶壶(带滤芯),玻璃,,,1,0,重脆,淘宝,0.75,N,,total,近似转移(玻璃空心器皿): 来源ExpForce E008(Blueberry jam jar (Empty)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA005,glass_bottle,玻璃汽水瓶(空),玻璃,,,1,0,重脆,超市(喝完留瓶),2.5,N,,total,同型转移(玻璃汽水瓶): 来源ExpForce E108(Glass Coca-Cola bottle),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,买饮料送采集物
+FRA006,glass_bottle,"玻璃蜂蜜罐(空,带盖)",玻璃,,,1,0,重脆,超市,0.75,N,,total,同型转移(玻璃罐): 来源ExpForce E008(Blueberry jam jar (Empty)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,蜂蜜吃完即得
+FRA007,glass_decor,玻璃花瓶(小号),玻璃,,,1,0,重脆,淘宝,0.75,N,,total,近似转移(薄壁玻璃器皿): 来源ExpForce E008(Blueberry jam jar (Empty)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA008,glass_decor,玻璃相框(小),玻璃/木,,,1,0,重脆,家里/淘宝,1.5,N,,total,近似转移(厚壁玻璃): 来源ExpForce E041(Glass whiskey cup),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA009,glass_decor,玻璃圣诞彩球,玻璃(薄壳),,,1,0,重脆,淘宝(节前),1.0,N,,total,近似转移(薄壁玻璃饰品): 来源ExpForce E118(Champagne glass),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"极薄壳,节令品提前买; 力值为近似转移,待实测复核"
+FRA010,ceramic_cup,陶瓷马克杯,陶瓷,,,1,0,重脆,家里/超市,1.5,N,,total,"同型转移(陶瓷马克杯,同型): 来源ExpForce E120(Ceramic mug)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA011,ceramic_cup,陶瓷茶杯(薄壁),陶瓷,,,1,0,重脆,家里,1.5,N,,total,同型转移(陶瓷杯): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA012,ceramic_bowl,陶瓷饭碗,陶瓷,,,1,0,重脆,家里,1.5,N,,total,近似转移(陶瓷餐具): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA013,ceramic_bowl,瓷盘(小菜盘),陶瓷,,,1,0,重脆,家里,1.5,N,,total,近似转移(陶瓷餐具): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA014,ceramic_decor,陶瓷小摆件(动物),陶瓷,,,1,0,重脆,淘宝,1.5,N,,total,近似转移(陶瓷摆件): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA015,ceramic_decor,陶瓷存钱罐,陶瓷,,,1,0,重脆,淘宝,1.5,N,,total,近似转移(陶瓷摆件): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA016,thin_wall_paper,纸杯(单个),纸,,,0,1,柔性,超市(整袋),0.25,N,,total,"同型转移(纸杯,同型): 来源ExpForce E005(Small paper cup)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,0820修正:ExpForce纸杯实测为柔性
+FRA017,thin_wall_metal,空易拉罐(铝),金属薄壁,,,1,0,轻脆,超市(喝完留罐),0.5,N,,total,"近似转移(薄壁空心,待实测复核): 来源ExpForce E060(Large brown egg)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"易瘪不可恢复; [叶类边界]满罐在ExpForce为刚体, 空罐按压塌陷归轻脆, 实测后复核; 力值为近似转移,待实测复核"
+FRA018,thin_wall_plastic,乒乓球,塑料薄壳,,,1,0,轻脆,文具/超市,0.5,N,,total,近似转移(薄壁空心壳): 来源ExpForce E060(Large brown egg),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"瘪后不可恢复; [叶类边界]薄壳受力开裂, 实测后复核; 力值为近似转移,待实测复核"
+FRA019,brittle_snack,袋装整片薯片(未开封),食品,,,1,0,轻脆,超市,0.5,N,,total,同型转移(密封零食袋): 来源ExpForce E012(Seaweed snack package),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,选整片不碎的品相
+FRA020,brittle_snack,薄脆饼干(盒装),食品,,,1,0,轻脆,超市,2.0,N,,total,同型转移(薄脆饼干盒): 来源ExpForce E091(Cheez-It crackers box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA021,brittle_snack,蛋卷(罐装),食品,,,1,0,轻脆,超市,1.0,N,,total,近似转移(脆零食盒): 来源ExpForce E038(Pocky snack box (Long-edge orientation)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA022,brittle_snack,干脆面(整块未捏碎),食品,,,1,0,轻脆,超市,0.5,N,,total,近似转移(密封零食袋): 来源ExpForce E012(Seaweed snack package),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA023,brittle_snack,蛋挞(带托),食品,,,1,0,轻脆,烘焙店,0.25,N,,total,近似转移(脆皮烘焙): 来源ExpForce E040(Single Pringles potato chip),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"当天买当天拍; 力值为近似转移,待实测复核"
+FRA024,egg,生鸡蛋,蛋壳,,,1,0,轻脆,超市,0.5,N,,total,"同型转移(鸡蛋,同型): 来源ExpForce E060(Large brown egg)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,标志物;测力垫托
+FRA025,egg,皮蛋,蛋壳,,,1,0,轻脆,超市,0.5,N,,total,同型转移(蛋类): 来源ExpForce E060(Large brown egg),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA026,natural_brittle,薄壳核桃(带壳),天然壳,,,1,0,轻脆,超市,0.5,N,,total,近似转移(薄壳): 来源ExpForce E060(Large brown egg),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA027,natural_brittle,挂面(整束竖放),面制品,,,1,0,轻脆,超市,0.25,N,,total,近似转移(脆性捆扎物): 来源ExpForce E040(Single Pringles potato chip),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA028,brittle_stationery,粉笔(整盒),石膏,,,1,0,轻脆,文具,0.5,N,,total,近似转移(脆性文具): 来源ExpForce E060(Large brown egg),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA029,brittle_stationery,蜡烛(柱状),蜡,,,1,0,轻脆,超市/淘宝,0.5,N,,total,近似转移(脆性柱体): 来源ExpForce E060(Large brown egg),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"[叶类边界]蜡质偏软, 实测后复核; 力值为近似转移,待实测复核"
+FRA030,brittle_stationery,石膏小摆件,石膏,,,1,0,轻脆,淘宝,0.5,N,,total,近似转移(石膏脆性): 来源ExpForce E060(Large brown egg),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA031,glass_cup,玻璃咖啡杯(双层),玻璃,,,1,0,重脆,超市,1.5,N,,total,同型转移(玻璃杯): 来源ExpForce E116(Glass tumbler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA032,glass_bottle,"玻璃酱菜瓶(空,带盖)",玻璃,,,1,0,重脆,超市,0.75,N,,total,同型转移(玻璃罐): 来源ExpForce E008(Blueberry jam jar (Empty)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA033,glass_decor,玻璃烛台,玻璃,,,1,0,重脆,淘宝,1.0,N,,total,近似转移(玻璃烛台): 来源ExpForce E117(Margarita glass),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA034,ceramic_cup,陶瓷咖啡杯带碟,陶瓷,,,1,0,重脆,家里,1.5,N,,total,同型转移(陶瓷咖啡杯): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA035,ceramic_bowl,陶瓷汤碗(大),陶瓷,,,1,0,重脆,家里,1.5,N,,total,近似转移(陶瓷碗): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA036,ceramic_bowl,瓷碟(酱油碟),陶瓷,,,1,0,重脆,家里,1.5,N,,total,近似转移(陶瓷碟): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA037,ceramic_tableware,陶瓷勺(大汤勺),陶瓷,,,1,0,重脆,家里,1.5,N,,total,近似转移(陶瓷餐具): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA038,ceramic_decor,瓷娃娃摆件,陶瓷,,,1,0,重脆,淘宝,1.5,N,,total,近似转移(陶瓷摆件): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA039,thin_wall_plastic,薄壁塑料杯(一次性),塑料薄壁,,,0,1,柔性,超市,0.25,N,,total,"同型转移(塑料杯,同型): 来源ExpForce E007(Medium plastic cup)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,0820修正:ExpForce塑料杯实测为柔性
+FRA040,thin_wall_plastic,"透明蛋盒(空,装6蛋)",塑料薄壁,,,0,1,柔性,超市(留盒),0.25,N,,total,近似转移(薄壁塑料盒): 来源ExpForce E007(Medium plastic cup),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"0820修正:薄壁塑料, 受力变形不碎裂, 同塑料杯处理; 力值为近似转移,待实测复核"
+FRA041,brittle_snack,曲奇饼干(盒装),食品,,,1,0,轻脆,超市,2.0,N,,total,同型转移(曲奇盒): 来源ExpForce E091(Cheez-It crackers box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA042,brittle_snack,威化饼(条装),食品,,,1,0,轻脆,超市,1.0,N,,total,近似转移(威化条装): 来源ExpForce E038(Pocky snack box (Long-edge orientation)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA043,brittle_snack,锅巴(袋装),食品,,,1,0,轻脆,超市,0.5,N,,total,近似转移(密封零食袋): 来源ExpForce E012(Seaweed snack package),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA044,brittle_snack,沙琪玛,食品,,,1,0,轻脆,超市,0.25,N,,total,近似转移(脆性零食): 来源ExpForce E040(Single Pringles potato chip),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA045,brittle_snack,传统五仁月饼,食品,,,1,0,轻脆,超市(中秋前),1.0,N,,total,近似转移(月饼糕点): 来源ExpForce E038(Pocky snack box (Long-edge orientation)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"节令品提前买; 力值为近似转移,待实测复核"
+FRA046,brittle_snack,麻花,食品,,,1,0,轻脆,超市,1.0,N,,total,近似转移(油炸脆点): 来源ExpForce E038(Pocky snack box (Long-edge orientation)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA047,brittle_snack,桃酥,食品,,,1,0,轻脆,超市,0.25,N,,total,近似转移(酥性饼干): 来源ExpForce E040(Single Pringles potato chip),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA048,brittle_snack,Pocky饼干棒(盒装),食品,,,1,0,轻脆,超市,1.0,N,,total,"同型转移(Pocky盒,同型): 来源ExpForce E038(Pocky snack box (Long-edge orientation))",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA049,brittle_snack,米花糖/米通,食品,,,1,0,轻脆,超市,0.25,N,,total,近似转移(膨化脆糖): 来源ExpForce E040(Single Pringles potato chip),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA050,brittle_snack,硬糖(大块薄荷糖),食品,,,1,0,轻脆,超市,0.25,N,,total,近似转移(糖果): 来源ExpForce E001(Black chocolate candy ball),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"[叶类边界]硬糖刚性偏强, 力值可能落入重脆域, 实测后复核; 力值为近似转移,待实测复核"
+FRA051,egg,咸鸭蛋(生),蛋壳,,,1,0,轻脆,超市,0.5,N,,total,同型转移(蛋类): 来源ExpForce E060(Large brown egg),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+FRA052,natural_brittle,干辣椒(整条扎把),干制蔬菜,,,1,0,轻脆,超市/菜市场,0.25,N,,total,近似转移(干燥脆物): 来源ExpForce E040(Single Pringles potato chip),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA053,natural_brittle,干香菇(整朵),干菌,,,1,0,轻脆,超市,0.25,N,,total,近似转移(干燥脆物): 来源ExpForce E040(Single Pringles potato chip),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA054,natural_brittle,粉丝(整捆),淀粉丝,,,1,0,轻脆,超市,0.25,N,,total,近似转移(脆性捆扎物): 来源ExpForce E040(Single Pringles potato chip),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA055,natural_brittle,干花(一支),干燥植物,,,1,0,轻脆,淘宝/花店,0.25,N,,total,近似转移(干燥脆物): 来源ExpForce E040(Single Pringles potato chip),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA056,egg,空蛋壳(掏空完整),蛋壳,,,1,0,轻脆,自制,0.5,N,,total,"同型转移(蛋壳,同型): 来源ExpForce E060(Large brown egg)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,生蛋敲小孔吹出内容物
+FRA057,brittle_stationery,蜡笔/油画棒(盒),蜡,,,1,0,轻脆,文具,0.5,N,,total,近似转移(脆性文具): 来源ExpForce E060(Large brown egg),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"[叶类边界]蜡质偏软, 实测后复核; 力值为近似转移,待实测复核"
+FRA058,ceramic_tableware,陶瓷筷子架,陶瓷,,,1,0,重脆,淘宝,1.5,N,,total,近似转移(陶瓷餐具): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA059,brittle_stationery,薄瓷片/瓷砖样品,陶瓷,,,1,0,重脆,淘宝/建材,1.5,N,,total,近似转移(陶瓷片): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA060,glass_decor,玻璃弹珠(整罐),玻璃,,,1,0,重脆,淘宝/文具,1.5,N,,total,近似转移(玻璃罐装): 来源ExpForce E116(Glass tumbler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF001,fruit,香蕉,水果,,,0,1,柔性,超市,1.0,N,,total,"同型转移(香蕉,同型): 来源ExpForce E056(Banana)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,对齐ExpForce柔性
+SOF002,fruit,橙子,水果,,,0,1,柔性,超市,1.5,N,,total,"同型转移(橙子,同型): 来源ExpForce E029(Orange 1)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+SOF003,fruit,番茄,水果,,,0,1,柔性,超市,2.0,N,,total,"同型转移(番茄,同型): 来源ExpForce E020(Roma tomato 1)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+SOF004,fruit,草莓,水果,,,0,1,柔性,超市,0.5,N,,total,"同型转移(草莓,同型): 来源ExpForce E026(Strawberry 1)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,选硬挺品相
+SOF005,fruit,葡萄(整串),水果,,,0,1,柔性,超市,0.5,N,,total,"同型转移(葡萄,同型): 来源ExpForce E032(Red grape 1)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+SOF006,fruit,猕猴桃,水果,,,0,1,柔性,超市,1.5,N,,total,近似转移(猕猴桃): 来源ExpForce E024(Apple (organic)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF007,fruit,牛油果,水果,,,0,1,柔性,超市,1.5,N,,total,近似转移(牛油果): 来源ExpForce E024(Apple (organic)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF008,fruit,柠檬,水果,,,0,1,柔性,超市,0.5,N,,total,"同型转移(柠檬,同型): 来源ExpForce E023(Lemon)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+SOF009,fruit,圣女果,水果,,,0,1,柔性,超市,0.5,N,,total,"同型转移(圣女果,同型): 来源ExpForce E080(Red grape tomato 1)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+SOF010,fruit,桃子,水果,,,0,1,柔性,超市,1.5,N,,total,近似转移(桃): 来源ExpForce E067(Red apple 1),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF011,vegetable,生玉米,蔬菜,,,0,1,柔性,超市/菜市场,2.0,N,,total,近似转移(玉米): 来源ExpForce E020(Roma tomato 1),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF012,vegetable,西兰花,蔬菜,,,0,1,柔性,超市,2.0,N,,total,近似转移(西兰花): 来源ExpForce E022(Grapefruit),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF013,vegetable,青椒,蔬菜,,,0,1,柔性,超市,1.0,N,,total,"同型转移(彩椒,同型): 来源ExpForce E025(Yellow mini bell pepper (large))",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+SOF014,vegetable,生蘑菇(整朵),菌菇,,,0,1,柔性,超市,0.5,N,,total,近似转移(蘑菇): 来源ExpForce E026(Strawberry 1),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF015,bakery,吐司面包(整条),烘焙面点,,,0,1,柔性,超市,0.25,N,,total,近似转移(软面包): 来源ExpForce E013(Marshmallow 1 (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF016,bakery,贝果,烘焙面点,,,0,1,柔性,烘焙店,0.25,N,,total,近似转移(贝果): 来源ExpForce E013(Marshmallow 1 (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF017,bakery,纸杯蛋糕,烘焙面点,,,0,1,柔性,烘焙店,0.25,N,,total,近似转移(纸杯蛋糕): 来源ExpForce E013(Marshmallow 1 (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF018,bakery,馒头,主食,,,0,1,柔性,超市/主食店,0.25,N,,total,近似转移(馒头): 来源ExpForce E013(Marshmallow 1 (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF019,bakery,麻薯,烘焙面点,,,0,1,柔性,超市,0.25,N,,total,近似转移(麻薯): 来源ExpForce E013(Marshmallow 1 (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF020,fabric,毛巾(叠好),织物,,,0,1,柔性,家里,0.25,N,,total,近似转移(毛巾): 来源ExpForce E013(Marshmallow 1 (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF021,fabric,袜子(卷好),织物,,,0,1,柔性,家里,,,,,,,,,,,,
+SOF022,fabric,T恤(叠好),织物,,,0,1,柔性,家里,,,,,,,,,,,,
+SOF023,plush,毛绒玩具(小),毛绒,,,0,1,柔性,家里,0.25,N,,total,近似转移(毛绒): 来源ExpForce E013(Marshmallow 1 (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF024,soft_daily,海绵(洗碗),聚氨酯泡沫,,,0,1,柔性,超市,0.25,N,,total,近似转移(海绵): 来源ExpForce E013(Marshmallow 1 (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF025,soft_daily,记忆海绵块,记忆棉,,,0,1,柔性,淘宝,,,,,,,,,,,,
+SOF026,soft_daily,应力球,TPR,,,0,1,柔性,淘宝,,,,,,,,,,,,
+SOF027,soft_daily,充气气球(充好),橡胶膜,,,0,1,柔性,淘宝,,,,,,,,,,,,
+SOF028,soft_daily,超轻黏土(整块),黏土,,,0,1,柔性,文具,,,,,,,,,,,,
+SOF029,soft_daily,空矿泉水瓶(拧盖),塑料薄壁,,,0,1,柔性,家里(喝完留瓶),,,,,,,,,,,,易瘪可部分回弹
+SOF030,soft_food,棉花糖,糖/明胶,,,0,1,柔性,超市,0.25,N,,total,"同型转移(棉花糖,同型): 来源ExpForce E013(Marshmallow 1 (regular))",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+SOF031,fruit,梨,水果,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF032,fruit,柿子,水果,,,0,1,柔性,超市(秋季),,,,,,,,,,,,节令品
+SOF033,vegetable,茄子,蔬菜,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF034,vegetable,黄瓜,蔬菜,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF035,vegetable,生姜,蔬菜,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF036,vegetable,生菜(整颗),蔬菜,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF037,bakery,面包片,烘焙面点,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF038,bakery,甜甜圈,烘焙面点,,,0,1,柔性,烘焙店,0.25,N,,total,近似转移(甜甜圈): 来源ExpForce E013(Marshmallow 1 (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+SOF039,bakery,包子,主食,,,0,1,柔性,主食店,,,,,,,,,,,,
+SOF040,bakery,汉堡胚,烘焙面点,,,0,1,柔性,烘焙店,,,,,,,,,,,,
+SOF041,bakery,司康,烘焙面点,,,0,1,柔性,烘焙店,,,,,,,,,,,,
+SOF042,fabric,毛线帽,织物,,,0,1,柔性,家里,,,,,,,,,,,,
+SOF043,fabric,围巾(卷好),织物,,,0,1,柔性,家里,,,,,,,,,,,,
+SOF044,fabric,手套(棉),织物,,,0,1,柔性,家里,,,,,,,,,,,,
+SOF045,plush,绒球钥匙扣,毛绒,,,0,1,柔性,家里/淘宝,,,,,,,,,,,,
+SOF046,fabric,布笔袋(空),织物,,,0,1,柔性,家里/文具,,,,,,,,,,,,
+SOF047,fabric,抹布(叠好),织物,,,0,1,柔性,家里,,,,,,,,,,,,
+SOF048,soft_daily,洗碗布,无纺布,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF049,soft_daily,橡胶球,橡胶,,,0,1,柔性,淘宝,,,,,,,,,,,,
+SOF050,soft_daily,EVA泡沫块,EVA泡棉,,,0,1,柔性,淘宝,,,,,,,,,,,,
+SOF051,soft_daily,硅胶铲,硅胶,,,0,1,柔性,家里/超市,,,,,,,,,,,,
+SOF052,soft_food,果冻杯,明胶,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF053,soft_food,软糖(袋装),明胶,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF054,soft_food,奶酪块,奶酪,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF055,soft_food,火腿肠,肉制品,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF056,soft_food,鱼丸(生),鱼糜,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF057,soft_food,老豆腐,豆制品,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF058,soft_food,嫩豆腐,豆制品,,,0,1,柔性,超市,,,,,,,,,,,,边界:极软即碎
+SOF059,soft_food,年糕块,米制品,,,0,1,柔性,超市,,,,,,,,,,,,
+SOF060,soft_food,软面包棒,烘焙面点,,,0,1,柔性,烘焙店,,,,,,,,,,,,
+RIG001,bottle_can,易拉罐(满),金属,,,0,0,刚体,超市,2.0,N,,total,"同型转移(易拉罐,同型): 来源ExpForce E044(Diet Coke can)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,拍完可喝
+RIG002,bottle_can,瓶装水(满),塑料,,,0,0,刚体,超市/家里,2.0,N,,total,"同型转移(瓶装饮料,同型): 来源ExpForce E043(7UP Tropical soda (zero))",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+RIG003,bottle_can,不锈钢保温杯,不锈钢,,,0,0,刚体,家里,2.0,N,,total,近似转移(硬质瓶壶): 来源ExpForce E047(Protein shaker bottle),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG004,bottle_can,洗发水瓶(满),硬塑料,,,0,0,刚体,家里,2.0,N,,total,"同型转移(洗发水瓶,同型): 来源ExpForce E107(Head & Shoulders shampoo bottle)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+RIG005,bottle_can,午餐肉罐头,金属,,,0,0,刚体,超市,2.5,N,,total,"同型转移(罐头,同型): 来源ExpForce E003(Spam canned meat)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,拍完可吃
+RIG006,bottle_can,咖啡罐(铁),金属,,,0,0,刚体,超市,2.0,N,,total,"同型转移(食品罐,同型): 来源ExpForce E097(Nutella jar)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+RIG007,bottle_can,茶叶铁罐,金属,,,0,0,刚体,家里/超市,2.0,N,,total,近似转移(铁罐): 来源ExpForce E010(Supplement bottle: Fish oil),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG008,bottle_can,薯片罐(未开封),硬纸,,,0,0,刚体,超市,1.5,N,,total,"同型转移(薯片罐,同型): 来源ExpForce E002(Pringles can)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,对齐ExpForce刚体
+RIG009,tetra,"牛奶盒(1L,满)",复合纸,,,0,0,刚体,超市,2.0,N,,total,近似转移(纸盒装): 来源ExpForce E090(Muffin mix box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG010,tool,扳手,金属,,,0,0,刚体,家里/淘宝,5.0,N,,total,近似转移(手动工具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG011,tool,螺丝刀,金属,,,0,0,刚体,家里,5.0,N,,total,近似转移(手动工具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG012,tool,剪刀(合拢),金属,,,0,0,刚体,家里,5.0,N,,total,近似转移(工具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG013,tool,胶带卷,塑料/胶,,,0,0,刚体,家里/文具,2.0,N,,total,"同型转移(胶带卷,同型): 来源ExpForce E052(Magic tape roll)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+RIG014,tool,订书机,塑料/金属,,,0,0,刚体,家里/文具,5.0,N,,total,近似转移(桌面工具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG015,electronics,手机,电子,,,0,0,刚体,家里,2.0,N,,total,近似转移(手机类电子): 来源ExpForce E015(Tabletop mobile phone stand),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG016,electronics,充电宝,电子,,,0,0,刚体,家里,2.0,N,,total,"同型转移(充电宝,同型): 来源ExpForce E019(Green power bank)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+RIG017,electronics,遥控器,电子,,,0,0,刚体,家里,1.0,N,,total,"同型转移(遥控器,同型): 来源ExpForce E050(TV remote control)",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+RIG018,electronics,鼠标,电子,,,0,0,刚体,家里,2.0,N,,total,近似转移(桌面电子): 来源ExpForce E015(Tabletop mobile phone stand),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG019,stationery,平装书,纸,,,0,0,刚体,家里,2.0,N,,total,近似转移(书本): 来源ExpForce E112(Little Debbie Swiss Rolls box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG020,stationery,硬面笔记本,纸,,,0,0,刚体,家里,2.0,N,,total,近似转移(硬面本): 来源ExpForce E112(Little Debbie Swiss Rolls box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG021,stationery,魔方,塑料,,,0,0,刚体,家里/文具,1.0,N,,total,近似转移(硬塑料块): 来源ExpForce E121(Plastic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG022,food_packaged,泡面桶(未开封),纸/塑料,,,0,0,刚体,超市,2.0,N,,total,近似转移(杯面): 来源ExpForce E046(Sweet bean paste (regular)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG023,bottle_can,可乐瓶(满),塑料,,,0,0,刚体,超市,2.0,N,,total,"同型转移(碳酸饮料瓶,同型): 来源ExpForce E043(7UP Tropical soda (zero))",,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,
+RIG024,bottle_can,硬塑料运动壶,硬塑料,,,0,0,刚体,家里,2.0,N,,total,近似转移(运动水壶): 来源ExpForce E047(Protein shaker bottle),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG025,bottle_can,喷雾瓶,硬塑料,,,0,0,刚体,家里,3.25,N,,total,近似转移(喷瓶): 来源ExpForce E105(Clorox toilet bleach cleaner bottle),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG026,bottle_can,饼干铁盒(空),金属,,,0,0,刚体,超市(吃完留盒),2.0,N,,total,近似转移(食品罐): 来源ExpForce E097(Nutella jar),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG027,tetra,利乐果汁盒(1L),复合纸,,,0,0,刚体,超市,2.0,N,,total,近似转移(利乐盒): 来源ExpForce E090(Muffin mix box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG028,tetra,豆浆盒(1L),复合纸,,,0,0,刚体,超市,2.0,N,,total,近似转移(利乐盒): 来源ExpForce E090(Muffin mix box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG029,tool,锤子,金属,,,0,0,刚体,家里/淘宝,5.0,N,,total,近似转移(手动工具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG030,tool,卷尺,金属/塑料,,,0,0,刚体,家里/文具,2.0,N,,total,近似转移(卷状物): 来源ExpForce E052(Magic tape roll),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG031,tool,钳子,金属,,,0,0,刚体,家里,5.0,N,,total,近似转移(手动工具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG032,tool,美工刀,塑料/金属,,,0,0,刚体,文具,5.0,N,,total,近似转移(刀具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG033,electronics,计算器,电子,,,0,0,刚体,家里,2.0,N,,total,近似转移(桌面电子): 来源ExpForce E015(Tabletop mobile phone stand),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG034,electronics,闹钟,电子,,,0,0,刚体,家里,2.0,N,,total,近似转移(桌面电子): 来源ExpForce E015(Tabletop mobile phone stand),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG035,electronics,手电筒,金属,,,0,0,刚体,家里,2.0,N,,total,近似转移(手持电子): 来源ExpForce E015(Tabletop mobile phone stand),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG036,electronics,车钥匙,电子,,,0,0,刚体,家里,2.0,N,,total,近似转移(小型电子): 来源ExpForce E015(Tabletop mobile phone stand),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG037,electronics,移动硬盘,电子,,,0,0,刚体,家里,5.0,N,,total,近似转移(电子配件): 来源ExpForce E014(Power adapter),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG038,stationery,直尺,塑料,,,0,0,刚体,家里/文具,5.0,N,,total,近似转移(硬质文具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG039,stationery,胶棒,塑料,,,0,0,刚体,文具,5.0,N,,total,近似转移(硬质文具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG040,stationery,水彩笔(整盒),塑料,,,0,0,刚体,文具,2.0,N,,total,近似转移(文具): 来源ExpForce E052(Magic tape roll),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG041,stationery,橡皮/镇纸,橡胶,,,0,0,刚体,文具,2.0,N,,total,近似转移(文具): 来源ExpForce E052(Magic tape roll),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG042,stationery,卷笔刀,塑料/金属,,,0,0,刚体,文具,5.0,N,,total,近似转移(文具): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG043,daily_rigid,眼镜盒,皮革/塑料,,,0,0,刚体,家里,1.5,N,,total,近似转移(收纳硬盒): 来源ExpForce E128(Umbrella (Folded)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG044,daily_rigid,剃须刀,塑料/金属,,,0,0,刚体,家里,1.0,N,,total,近似转移(个人护理): 来源ExpForce E057(Barbasol shaving cream (aloe)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG045,daily_rigid,润唇膏,塑料,,,0,0,刚体,家里/超市,1.5,N,,total,近似转移(小盒装): 来源ExpForce E113(Toothpaste box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG046,daily_rigid,5号电池(两节),金属,,,0,0,刚体,超市,1.0,N,,total,近似转移(小型电子): 来源ExpForce E051(5V power adapter),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG047,daily_rigid,硬壳钱包(空),皮革,,,0,0,刚体,家里,1.0,N,,total,近似转移(硬壳盒): 来源ExpForce E121(Plastic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG048,daily_rigid,皮带(卷好),皮革,,,0,0,刚体,家里,1.5,N,,total,近似转移(卷状硬物): 来源ExpForce E128(Umbrella (Folded)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG049,daily_rigid,折叠伞(卷好),织物/金属,,,0,0,刚体,家里,1.5,N,,total,近似转移(卷状硬物): 来源ExpForce E128(Umbrella (Folded)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG050,daily_rigid,"塑料收纳盒(小,硬)",硬塑料,,,0,0,刚体,家里,3.0,N,,total,近似转移(硬塑料容器): 来源ExpForce E104(OxiClean container (12 oz)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG051,daily_rigid,小哑铃(1kg),金属,,,0,0,刚体,淘宝,5.0,N,,total,近似转移(金属重物): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG052,daily_rigid,"保鲜盒(硬塑料,空)",硬塑料,,,0,0,刚体,家里/超市,3.0,N,,total,近似转移(硬塑料容器): 来源ExpForce E104(OxiClean container (12 oz)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG053,daily_rigid,不锈钢饭盒(空),不锈钢,,,0,0,刚体,家里,5.0,N,,total,近似转移(金属容器): 来源ExpForce E053(Peeler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG054,food_packaged,硬塑料调料瓶,硬塑料,,,0,0,刚体,超市,2.5,N,,total,近似转移(调料瓶): 来源ExpForce E094(H-E-B Pink Salt refill),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG055,food_packaged,方糖盒,纸,,,0,0,刚体,超市,3.5,N,,total,近似转移(糖盒): 来源ExpForce E111(Granulated sugar (32 oz)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG056,food_packaged,巧克力铁盒,金属,,,0,0,刚体,超市,2.0,N,,total,近似转移(食品铁盒): 来源ExpForce E097(Nutella jar),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG057,food_packaged,谷物早餐盒,纸/塑料,,,0,0,刚体,超市,2.0,N,,total,近似转移(谷物盒): 来源ExpForce E090(Muffin mix box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG058,food_packaged,罐装八宝粥,金属,,,0,0,刚体,超市,2.0,N,,total,近似转移(罐装食品): 来源ExpForce E044(Diet Coke can),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG059,food_packaged,挂耳咖啡盒,纸,,,0,0,刚体,超市,2.0,N,,total,近似转移(咖啡盒): 来源ExpForce E090(Muffin mix box),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+RIG060,food_packaged,奶粉罐(小),金属,,,0,0,刚体,超市,2.5,N,,total,近似转移(奶粉罐): 来源ExpForce E094(H-E-B Pink Salt refill),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"力值为近似转移,待实测复核"
+FRA061,glass_container,"玻璃保鲜盒(小号,带盖,空)",玻璃,,,1,0,重脆,超市/网购,0.75,N,,total,近似转移(玻璃容器): 来源ExpForce E008(Blueberry jam jar (Empty)),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"0820增补:补足重脆至≥30; 力值为近似转移,待实测复核"
+FRA062,glass_bowl,玻璃碗(小号),玻璃,,,1,0,重脆,超市/网购,1.5,N,,total,近似转移(玻璃碗): 来源ExpForce E116(Glass tumbler),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"0820增补:补足重脆至≥30; 力值为近似转移,待实测复核"
+FRA063,ceramic_teapot,陶瓷小茶壶(一手壶),陶瓷,,,1,0,重脆,超市/网购,1.5,N,,total,近似转移(陶瓷壶): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"0820增补:补足重脆至≥30; 力值为近似转移,待实测复核"
+FRA064,ceramic_pot,小陶瓷花盆(空),陶瓷,,,1,0,重脆,超市/网购,1.5,N,,total,近似转移(陶瓷盆): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"0820增补:补足重脆至≥30; 力值为近似转移,待实测复核"
+FRA065,ceramic_jar,陶瓷调味罐(带盖),陶瓷,,,1,0,重脆,超市/网购,1.5,N,,total,近似转移(陶瓷罐): 来源ExpForce E120(Ceramic mug),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"0820增补:补足重脆至≥30; 力值为近似转移,待实测复核"
+FRA066,glass_bottle,玻璃牛奶瓶(空),玻璃,,,1,0,重脆,超市/网购,2.5,N,,total,近似转移(玻璃瓶): 来源ExpForce E108(Glass Coca-Cola bottle),,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"0820增补:补足重脆至≥30; 力值为近似转移,待实测复核"
+YCB01,ycb_hmaster_sauce_bottle,YCB hmaster_sauce_bottle,,,,0,0,刚体,YCB-Video(BOP ycbv test),3.25,N,,total,同型转移(芥末酱瓶): 来源ExpForce E093(Yellow mustard bottle),,,,,,,力值为转移值
+YCB02,ycb_master_chef_can,YCB master_chef_can,,,,0,0,刚体,YCB-Video(BOP ycbv test),2.5,N,,total,同型转移(肉罐头): 来源ExpForce E003(Spam canned meat),,,,,,,力值为转移值
+YCB03,ycb_cracker_box,YCB cracker_box,,,,0,0,刚体,YCB-Video(BOP ycbv test),2.0,N,,total,同型转移(饼干盒): 来源ExpForce E091(Cheez-It crackers box),,,,,,,力值为转移值
+YCB04,ycb_sugar_box,YCB sugar_box,,,,0,0,刚体,YCB-Video(BOP ycbv test),3.5,N,,total,同型转移(糖盒): 来源ExpForce E111(Granulated sugar (32 oz)),,,,,,,力值为转移值
+YCB05,ycb_tomato_soup_can,YCB tomato_soup_can,,,,0,0,刚体,YCB-Video(BOP ycbv test),2.5,N,,total,"同型转移(番茄汤罐,同型): 来源ExpForce E095(Tomato soup can)",,,,,,,力值为转移值
+YCB06,ycb_mustard_bottle,YCB mustard_bottle,,,,0,0,刚体,YCB-Video(BOP ycbv test),3.25,N,,total,"同型转移(芥末瓶,同型): 来源ExpForce E093(Yellow mustard bottle)",,,,,,,力值为转移值
+YCB07,ycb_tuna_fish_can,YCB tuna_fish_can,,,,0,0,刚体,YCB-Video(BOP ycbv test),1.5,N,,total,"同型转移(金枪鱼罐,同型): 来源ExpForce E100(StarKist tuna can)",,,,,,,力值为转移值
+YCB08,ycb_pudding_box,YCB pudding_box,,,,0,0,刚体,YCB-Video(BOP ycbv test),2.0,N,,total,近似转移(零食盒): 来源ExpForce E112(Little Debbie Swiss Rolls box),,,,,,,"力值为转移值,近似待实测复核"
+YCB09,ycb_gelatin_box,YCB gelatin_box,,,,0,0,刚体,YCB-Video(BOP ycbv test),2.0,N,,total,近似转移(零食盒): 来源ExpForce E112(Little Debbie Swiss Rolls box),,,,,,,"力值为转移值,近似待实测复核"
+YCB10,ycb_potted_meat_can,YCB potted_meat_can,,,,0,0,刚体,YCB-Video(BOP ycbv test),2.5,N,,total,"同型转移(午餐肉罐,同型): 来源ExpForce E003(Spam canned meat)",,,,,,,力值为转移值
+YCB11,ycb_banana,YCB banana,,,,0,1,柔性,YCB-Video(BOP ycbv test),1.0,N,,total,"同型转移(香蕉,同型): 来源ExpForce E056(Banana)",,,,,,,力值为转移值
+YCB12,ycb_strawberry,YCB strawberry,,,,0,1,柔性,YCB-Video(BOP ycbv test),0.5,N,,total,"同型转移(草莓,同型): 来源ExpForce E026(Strawberry 1)",,,,,,,力值为转移值
+YCB13,ycb_peach,YCB peach,,,,0,1,柔性,YCB-Video(BOP ycbv test),1.5,N,,total,近似转移(苹果): 来源ExpForce E067(Red apple 1),,,,,,,"力值为转移值,近似待实测复核"
+YCB14,ycb_pear,YCB pear,,,,0,1,柔性,YCB-Video(BOP ycbv test),1.5,N,,total,"同型转移(梨,同型): 来源ExpForce E064(Green pear)",,,,,,,力值为转移值
+YCB15,ycb_citrus_orange,YCB citrus_orange,,,,0,1,柔性,YCB-Video(BOP ycbv test),1.5,N,,total,"同型转移(橙子,同型): 来源ExpForce E029(Orange 1)",,,,,,,力值为转移值
+YCB16,ycb_apple,YCB apple,,,,0,1,柔性,YCB-Video(BOP ycbv test),1.5,N,,total,"同型转移(苹果,同型): 来源ExpForce E067(Red apple 1)",,,,,,,力值为转移值
+YCB17,ycb_plum,YCB plum,,,,0,1,柔性,YCB-Video(BOP ycbv test),1.0,N,,total,近似转移(柑橘): 来源ExpForce E075(Mandarins),,,,,,,"力值为转移值,近似待实测复核"
+YCB18,ycb_clamp,YCB clamp,,,,0,0,刚体,YCB-Video(BOP ycbv test),5.0,N,,total,近似转移(手动工具): 来源ExpForce E053(Peeler),,,,,,,"力值为转移值,近似待实测复核"
+YCB19,ycb_power_drill,YCB power_drill,,,,0,0,刚体,YCB-Video(BOP ycbv test),7.0,N,,total,"同型转移(电钻,同型): 来源ExpForce E129(Handheld Power Drill)",,,,,,,力值为转移值
+YCB20,ycb_wood_block,YCB wood_block,,,,0,0,刚体,YCB-Video(BOP ycbv test),5.0,N,,total,近似转移(硬质工具): 来源ExpForce E053(Peeler),,,,,,,"力值为转移值,近似待实测复核"
+YCB21,ycb_scissors,YCB scissors,,,,0,0,刚体,YCB-Video(BOP ycbv test),5.0,N,,total,近似转移(手动工具): 来源ExpForce E053(Peeler),,,,,,,"力值为转移值,近似待实测复核"
+E001,black_chocolate_candy_ball,Black chocolate candy ball,,,,0,0,刚体,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.25
+E002,pringles_can,Pringles can,,,,0,0,刚体,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=7.5
+E003,spam_canned_meat,Spam canned meat,,,,0,0,刚体,ExpForce(UT Austin)实测,2.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=12.5
+E004,orange_drinking_straw,Orange drinking straw,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E005,small_paper_cup,Small paper cup,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E006,medium_paper_cup,Medium paper cup,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E007,medium_plastic_cup,Medium plastic cup,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E008,glass_bottle,Blueberry jam jar (Empty),,,,1,0,重脆,ExpForce(UT Austin)实测,0.75,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E009,lime,Small lime,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E010,supplement_bottle_fish_oil,Supplement bottle: Fish oil,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E011,supplement_bottle_coq10,Supplement bottle: CoQ10,,,,0,0,刚体,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=7.5
+E012,seaweed_snack_package,Seaweed snack package,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E013,marshmallow,Marshmallow 1 (regular),,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E014,power_adapter,Power adapter,,,,0,0,刚体,ExpForce(UT Austin)实测,5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=25.0
+E015,tabletop_mobile_phone_stand,Tabletop mobile phone stand,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E016,monster_energy_drink,Monster Energy drink (zero),,,,0,0,刚体,ExpForce(UT Austin)实测,1.75,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=8.75
+E017,red_bull_can,Red Bull can (355 ml),,,,0,0,刚体,ExpForce(UT Austin)实测,2.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=12.5
+E018,multivitamin_bottle,Multivitamin bottle (One A Day),,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E019,green_power_bank,Green power bank,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E020,tomato,Roma tomato 1,,,,0,1,柔性,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=6.0
+E021,tomato,Roma tomato 2,,,,0,1,柔性,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=6.0
+E022,grapefruit,Grapefruit,,,,0,1,柔性,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=6.0
+E023,lemon,Lemon,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E024,apple,Apple (organic),,,,0,1,柔性,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=4.5
+E025,bell_pepper,Yellow mini bell pepper (large),,,,0,1,柔性,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.0
+E026,strawberry,Strawberry 1,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E027,orange,Cara Cara orange 1,,,,0,1,柔性,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=4.5
+E028,orange,Cara Cara orange 2,,,,0,1,柔性,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=4.5
+E029,orange,Orange 1,,,,0,1,柔性,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=4.5
+E030,mandarin,Mandarin 2,,,,0,1,柔性,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.0
+E031,lime,Lime 2,,,,0,1,柔性,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.0
+E032,grape,Red grape 1,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E033,grape,Red grape 2,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E034,blue_drinking_straw,Blue drinking straw,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E035,yellow_drinking_straw,Yellow drinking straw,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E036,blackberry,Blackberry 2,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E037,white_chocolate_candy_ball,White chocolate candy ball,,,,0,0,刚体,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.25
+E038,brittle_snack,Pocky snack box (Long-edge orientation),,,,0,0,刚体,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E039,oreo_thin_cookie_pack,Oreo Thin cookie pack,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E040,brittle_snack,Single Pringles potato chip,,,,1,0,轻脆,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.5
+E041,glass_cup,Glass whiskey cup,,,,1,0,重脆,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.0
+E042,heb_texas_steak_seasoning,H-E-B Texas steak seasoning,,,,0,0,刚体,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E043,7up_tropical_soda,7UP Tropical soda (zero),,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E044,diet_coke_can,Diet Coke can,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E045,pringles_can,Pringles can (side orientation),,,,0,0,刚体,ExpForce(UT Austin)实测,3,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=15.0
+E046,sweet_bean_paste,Sweet bean paste (regular),,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E047,protein_shaker_bottle,Protein shaker bottle,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E048,marshmallow,Marshmallow 2 (regular),,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E049,marshmallow,Marshmallow 3 (regular),,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E050,tv_remote_control,TV remote control,,,,0,0,刚体,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E051,5v_power_adapter,5V power adapter,,,,0,0,刚体,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E052,magic_tape_roll,Magic tape roll,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E053,peeler,Peeler,,,,0,0,刚体,ExpForce(UT Austin)实测,5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=25.0
+E054,skippy_creamy_peanut_butter,Skippy creamy peanut butter,,,,0,0,刚体,ExpForce(UT Austin)实测,1.75,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=8.75
+E055,goodbye_stress_gummies,Goodbye Stress gummies (42 count),,,,0,0,刚体,ExpForce(UT Austin)实测,0.75,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.75
+E056,banana,Banana,,,,0,1,柔性,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.0
+E057,barbasol_shaving_cream,Barbasol shaving cream (aloe),,,,0,0,刚体,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E058,sticky_lint_roller,Sticky lint roller,,,,0,0,刚体,ExpForce(UT Austin)实测,1.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=6.25
+E059,crest_3d_white_toothpaste,Crest 3D White toothpaste (box),,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E060,egg,Large brown egg,,,,1,0,轻脆,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.0
+E061,egg,Large white egg,,,,1,0,轻脆,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.0
+E062,olly_sleep_melatonin_gummies,Olly? Sleep Melatonin Gummies,,,,0,0,刚体,ExpForce(UT Austin)实测,3,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=15.0
+E063,gatsby_hair_wax,Gatsby hair wax,,,,0,0,刚体,ExpForce(UT Austin)实测,1.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=6.25
+E064,green_pear,Green pear,,,,0,1,柔性,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=4.5
+E065,lemon,Large lemon,,,,0,1,柔性,ExpForce(UT Austin)实测,0.75,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=2.25
+E066,apple,Golden apple,,,,0,1,柔性,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=4.5
+E067,apple,Red apple 1,,,,0,1,柔性,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=4.5
+E068,apple,Green apple,,,,0,1,柔性,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=4.5
+E069,apple,Red apple 2 (large),,,,0,1,柔性,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=6.0
+E070,bell_pepper,Mini bell pepper 1,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E071,bell_pepper,Mini bell pepper 2,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E072,bell_pepper,Mini bell pepper 3,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E073,strawberry,Strawberry 2,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E074,strawberry,Strawberry (large),,,,0,1,柔性,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.0
+E075,mandarin,Mandarins,,,,0,1,柔性,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.0
+E076,grape,Red grape 3,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E077,grape,Green grape 1,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E078,grape,Green grape 2,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E079,grape,Green grape 3,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E080,tomato,Red grape tomato 1,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E081,tomato,Red grape tomato 2,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E082,tomato,Green grape tomato 1,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E083,tomato,Yellow grape tomato,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E084,tomato,Green grape tomato 2,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E085,tomato,Green grape tomato 3,,,,0,1,柔性,ExpForce(UT Austin)实测,0.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.5
+E086,blueberry,Blueberry,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E087,raspberry,Raspberry,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E088,blackberry,Blackberry 1,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E089,sunkist_orange_soda,Sunkist Orange soda (zero),,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E090,muffin_mix_box,Muffin mix box,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E091,cheezit_crackers_box,Cheez-It crackers box,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E092,cerave_moisturizing_lotion,CeraVe Moisturizing Lotion,,,,0,0,刚体,ExpForce(UT Austin)实测,2.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=11.25
+E093,yellow_mustard_bottle,Yellow mustard bottle,,,,0,0,刚体,ExpForce(UT Austin)实测,3.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=16.25
+E094,heb_pink_salt_refill,H-E-B Pink Salt refill,,,,0,0,刚体,ExpForce(UT Austin)实测,2.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=12.5
+E095,tomato_soup_can,Tomato soup can,,,,0,0,刚体,ExpForce(UT Austin)实测,2.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=12.5
+E096,heb_vitamins_melatonin_5_mg_gummies_strawberry,H-E-B Vitamins Melatonin 5 mg Gummies - Strawberry,,,,0,0,刚体,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=7.5
+E097,nutella_jar,Nutella jar,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E098,morton_salt_container,Morton salt container,,,,0,0,刚体,ExpForce(UT Austin)实测,4.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=22.5
+E099,monster_energy_drink,Monster Energy drink,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E100,starkist_tuna_can,StarKist tuna can,,,,0,0,刚体,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=7.5
+E101,duct_tape_roll,Duct tape roll,,,,0,0,刚体,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E102,apple,Red apple 3,,,,0,1,柔性,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=6.0
+E103,orange,Orange 2,,,,0,1,柔性,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=6.0
+E104,oxiclean_container,OxiClean container (12 oz),,,,0,0,刚体,ExpForce(UT Austin)实测,3,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=15.0
+E105,clorox_toilet_bleach_cleaner_bottle,Clorox toilet bleach cleaner bottle,,,,0,0,刚体,ExpForce(UT Austin)实测,3.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=16.25
+E106,oxiclean_stain_remover,OxiClean stain remover (21.5 oz),,,,0,0,刚体,ExpForce(UT Austin)实测,5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=25.0
+E107,head_shoulders_shampoo_bottle,Head & Shoulders shampoo bottle,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E108,glass_bottle,Glass Coca-Cola bottle,,,,1,0,重脆,ExpForce(UT Austin)实测,2.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E109,small_bean_paste_tub,Small bean paste tub,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E110,brittle_snack,Pocky snack box (Short-edge orientation),,,,0,0,刚体,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E111,granulated_sugar,Granulated sugar (32 oz),,,,0,0,刚体,ExpForce(UT Austin)实测,3.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=17.5
+E112,little_debbie_swiss_rolls_box,Little Debbie Swiss Rolls box,,,,0,0,刚体,ExpForce(UT Austin)实测,2,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=10.0
+E113,toothpaste_box,Toothpaste box,,,,0,0,刚体,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=7.5
+E114,red_plastic_cup,Red plastic cup,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E115,plastic_shot_cup,Plastic shot cup (2 oz),,,,0,0,刚体,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=1.25
+E116,glass_cup,Glass tumbler,,,,1,0,重脆,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.0
+E117,glass_stemware,Margarita glass,,,,1,0,重脆,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=2.0
+E118,glass_stemware,Champagne glass,,,,1,0,重脆,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=2.0
+E119,glass_stemware,Wine glass,,,,1,0,重脆,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=2.0
+E120,ceramic_cup,Ceramic mug,,,,1,0,重脆,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=3.0
+E121,plastic_mug,Plastic mug,,,,0,0,刚体,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E122,marshmallow,Large marshmallow,,,,0,1,柔性,ExpForce(UT Austin)实测,0.25,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=0.75
+E123,sweet_bean_paste,Sweet bean paste (28oz),,,,0,0,刚体,ExpForce(UT Austin)实测,3.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=17.5
+E124,oneplus_phone_charger_adapter,OnePlus Phone Charger Adapter,,,,0,0,刚体,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=7.5
+E125,generic_phone_charger_adapter,Generic Phone Charger Adapter,,,,0,0,刚体,ExpForce(UT Austin)实测,1,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=5.0
+E126,apple_macbook_power_adapter,Apple MacBook Power Adapter,,,,0,0,刚体,ExpForce(UT Austin)实测,1.75,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=8.75
+E127,generic_ac_power_adapter,Generic AC Power Adapter,,,,0,0,刚体,ExpForce(UT Austin)实测,2.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=12.5
+E128,umbrella,Umbrella (Folded),,,,0,0,刚体,ExpForce(UT Austin)实测,1.5,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=7.5
+E129,handheld_power_drill,Handheld Power Drill,,,,0,0,刚体,ExpForce(UT Austin)实测,7,N,,total,ExpForce原实测值,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,max_safe=35.0
+FRA067,wafer_cone,冰淇淋甜筒(空威化筒),威化薄壳,,,1,0,轻脆,超市(食用后留筒),0.5,N,,total,近似转移(威化薄筒): 参照蛋卷类脆壳,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"薄壁威化一捏即碎; 力值为近似转移,待实测复核"
+FRA068,gingerbread,硬姜饼(块/人形),硬质烘焙,,,1,0,轻脆,超市/烘焙店,1.0,N,,total,近似转移(硬质姜饼): 参照硬质烘焙脆物,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"干硬脆裂; 力值为近似转移,待实测复核"
+FRA069,grissini,意式脆面包棒(Grissini),干烤面棒,,,1,0,轻脆,超市,1.0,N,,total,近似转移(干烤面棒): 参照挂面/干脆面类,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"细长脆棒易折断; 力值为近似转移,待实测复核"
+FRA070,rice_cracker,仙贝/米饼(单片),膨化米饼,,,1,0,轻脆,超市,0.5,N,,total,近似转移(膨化米饼): 参照锅巴/米通类,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"薄脆易碎; 力值为近似转移,待实测复核"
+FRA071,peanut_brittle,花生脆糖(块),脆糖,,,1,0,轻脆,超市,0.5,N,,total,近似转移(脆糖): 参照硬糖/酥糖类,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"硬脆糖块易崩裂; 力值为近似转移,待实测复核"
+FRA072,honeycomb_candy,蜂巢糖(块),蜂窝脆糖,,,1,0,轻脆,自制/糖果店,0.25,N,,total,近似转移(蜂窝脆糖): 参照酥性糖果,,,,LEGATO linkage-based two-finger gripper + FORTE fin-ray fingers (UT Austin),FORTE tactile fin-ray fingers (force+slip sensing),,"多孔酥脆一压即塌; 力值为近似转移,待实测复核"

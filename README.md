@@ -2,6 +2,12 @@
 
 > 输入物体图片 → 输出安全抓力区间 [F_min, F_max]（牛顿）+ 类别（刚体 / 柔性 / 易碎·轻脆 / 易碎·重脆）
 > 供 SafetyVLA 上层策略做 pre-grasp 力度先验；不确定时输出 unknown 并移交触觉后验。
+> 当前主项目代号 **V-MaST**（**V**ision-based **Ma**terial **S**afety **T**hreshold
+> prediction，基于视觉的材料安全阈值预测）——详见下方「〇·二」节。
+
+来源页面：https://github.com/RLCL-EIT/robotics_arxiv_daily （Tactile / Visuo-Tactile 板块）
+筛选主题：机械臂/夹爪抓取物体时的接触力、抓取压力、安全（不损伤物体）力范围。
+分类：刚体、柔性物体、易碎物品。
 
 **当前状态（2026-08-20）**：A1 阶段 1 已定型 —— **域路由融合架构**，同相机 100% / 跨相机 77% / 跨相机易碎召回 100%（视觉模型时代为 96% / 47% / 0%）。
 
@@ -60,6 +66,23 @@ python ExpForce数据集/fuse_visual_retrieval.py        # 域路由融合评测
 |---|---|
 | [dinov3_dual/](dinov3_dual) | 双流模型（DINOv3 + Depth Anything V2，骨干全冻结）——阶段 2 激活，深度流任务=空洞率门控/壁厚/质量估计 |
 | 4T 盘 `safetyvtla_A1/` | model_cache（SigLIP 3.3GB）/ augmented（2100 张增强图）/ features（嵌入索引） |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+〇·二、V-MaST 自采数据集与单流模型（当前工作重心）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+项目代号 **V-MaST**（**V**ision-based **Ma**terial **S**afety **T**hreshold
+prediction，基于视觉的材料安全阈值预测）：以 RGB 视觉先验（DINOv2 特征 +
+PaliGemma VLM 语义检索）预测物体材料类别与抓取安全力阈值（f_min / f_max），
+集成于 π0.5 VLA。数据集：RGB_dataset/（结构见其 README_数据集结构说明.md）。
+（2026-08-20 决策：双流方案废弃，仅建 DINO 单流模型。）
+
+【数据采集准备/】RGB 自采物体清单（2026-08-19）
+- 物体清单.html —— 三类物体各 60 个候选（易碎优先，公开 RGB-D 数据为零），
+  每类前 30 个为首批必采（满足规范 A 级"最低可启动"线）；含分类边界速查、
+  采购渠道与预算（全部 180 个约 ¥1100，首批约 ¥570）；浏览器打开可勾选追踪收集进度。
+- objects_模板.csv —— 180 行预填模板（object_id/family_id/材质/渠道），质量尺寸与
+  力值列待实测后填写；family_id 用于训练/测试隔离切分，禁止按图片随机切分。
 
 ### 文档（docs/）
 
