@@ -28,11 +28,14 @@ n_mass_meas = sum(1 for r in objs if r["mass_source"] == "ExpForce本物实测")
 n_mass_ref = sum(1 for r in objs if r["mass_source"].startswith("ExpForce同型参照"))
 n_dim = sum(1 for r in objs if r["dimensions_m"])
 n_fmax = sum(1 for r in objs if r["f_max_measured_N"])
+n_fmax_fea = sum(1 for r in objs if r["f_max_measured_N"] and "GraspSense" in r["f_max_source"])
 n_single = sum(1 for r in objs if r["n_images"] == "1")
 
 README = f"""# SafetyVTLA 第一批数据交付（A 级 visual_prior）
 
-交付日期：2026-08-21
+交付日期：2026-08-21（2026-08-23 修订：删除 3 个柠檬错误 f_max 引用、新增皮蛋/薄壳核桃
+2 个食品质构文献实测 f_max、更正 FRA003 f_max 标签"文献实测"→"文献近似"；同日新增
+f_max_single_finger_N 单指列供单指力传感器控制器直接比对，详见 §4）
 交付等级：**A 级（离线视觉先验）**。B/C 级（在线 shadow / 真机闭环）所需数据未包含，
 predictor 与 executor 保持 **disarmed**（数据要求 §0）。
 构建脚本：`数据采集准备/build_delivery.py`（可复现）；比对脚本：`check_flag_consistency.py`。
@@ -86,11 +89,21 @@ safety_vtla_data_delivery_20260821/
   （非本物实测，f_min_source 列逐物体标明参照物，trial_values 列注明"参照官方未发布
   逐次原始值(仅中位数)"）。其余 {181 - n_fmin_meas - n_fmin_tr} 个物体无实测力值，
   f_min 列为空，仅作分类用途（f_min_source=无实测值）。
-- **f_max 警示**：{n_fmax} 个物体带 f_max_measured_N，全部为**跨平台文献实测（换算）值**
-  （如鸡蛋平板压缩破碎力 42N×2=84N 两指合力），f_max_semantics/f_max_source/force_note
-  列逐物体写明换算依据与文献证据。它们是**弱先验/离线评测参考**，
+- **f_max 警示**：{n_fmax} 个物体带 f_max_measured_N，其中 {n_fmax - n_fmax_fea} 个为**跨平台文献/国标实测（换算）值**
+  （如鸡蛋平板压缩破碎力 42N×2=84N 两指合力、皮蛋赤道平板压缩破裂力 15.59N×2=31.18N），
+  {n_fmax_fea} 个玻璃杯（FRA002/FRA003）为 **GraspSense FEA 模型计算容许力近似（非实测）**，
+  f_max_semantics/f_max_source/force_note 列逐物体写明换算依据与文献证据。
+  2026-08-23 审计：E023/E065/SOF008 原引用 50.57N 经查为香橼果皮切块 50% 应变中位力
+  （物种+试样+指标三重错误）已删除；皮蛋/核桃两例为食品质构文献整物平板压缩实测。
+- **f_max 单指列（单指力传感器控制器用）**：`f_max_single_finger_N` = f_max_measured_N / 2。
+  其中 39 个文献换算物体该值即文献原始单接触报告值（数学一致）；3 个夹持口径未确认物体
+  （E026/E073/E074 莓果 0.6N→0.3N）与 2 个 FEA 近似（FRA002/FRA003 69N→34.5N）
+  因主列已保守按合力语义，除以 2 后仍处保守方向（真实阈值只会不低于此值）。
+  **单指力传感器（读数=单指法向力）的闭环控制器应直接比对此列**；
+  误用合力列会造成 2 倍危险高估。f_min 侧同理由 f_min_single_finger_N 列显式给出。
+  它们是**弱先验/离线评测参考**，
   **不是** Gen3 + Robotiq 2F-85 + Sensor3D 同平台破坏性上限实测真值
-  （缺口整理 §4.2.B）。同构 F_max 真值到位前，任何 f_max 回归结果不得对外宣称
+  （缺口整理 §4.2.B）。同构 Fmax 真值到位前，任何 f_max 回归结果不得对外宣称
   "Gen3 视觉→安全阈值"。
 
 ## 5. 缺失字段清单（如实申报，无事后补写）
@@ -143,7 +156,7 @@ safety_vtla_data_delivery_20260821/
 
 | 检查项 | 结果 |
 |---|---|
-| 所有力值单位都是 N，语义总力/单指明确 | 通过（双列并存+显式换算规则）|
+| 所有力值单位都是 N，语义总力/单指明确 | 通过（f_min/f_max 均双列并存+显式换算规则+单指列）|
 | 图像/深度/触觉/关节消息有 source 与 receive timestamp | **不适用**（A 级静态图，无时间流；缺失已在 §5 申报）|
 | 没有把 dropout 写成零力 | 通过（无触觉流）|
 | 没有伪深度冒充真实深度 | 通过（无深度数据）|

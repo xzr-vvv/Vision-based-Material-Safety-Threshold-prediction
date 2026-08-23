@@ -88,7 +88,7 @@ def main():
         "f_min_single_finger_N", "f_min_source", "measurement_protocol",
         "trial_count", "trial_values", "selected_value",
         "gripper_model", "sensor_model", "calibration_id",
-        "f_max_measured_N", "f_max_semantics", "f_max_source", "force_note",
+        "f_max_measured_N", "f_max_single_finger_N", "f_max_semantics", "f_max_source", "force_note",
         "f_min_evidence", "f_max_evidence",
         "expforce_object_name", "category", "leaf_class", "l1_gate", "n_images",
         "mass_source", "dimensions_basis", "volume_m3", "density_kg_m3",
@@ -178,6 +178,7 @@ def main():
                 fmax_sem += f";换算两指合力={fm['f_max_total_N']}N"
             row.update({
                 "f_max_measured_N": d["fmax"],
+                "f_max_single_finger_N": fm.get("f_max_single_N", ""),
                 "f_max_semantics": fmax_sem,
                 "f_max_source": fm.get("f_max_basis", ""),
             })
