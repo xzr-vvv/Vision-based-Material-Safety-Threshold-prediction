@@ -2,7 +2,7 @@
 r"""组装 SafetyVTLA 第一批交付包 (A级 visual_prior)
 按 SAFETYVTLA_DATA_REQUIREMENTS_V1.md §1.1 目录/字段, §4 第一批, §5 结构, §6 自检。
 
-输出: E:\A-触觉机器学习\safety_vtla_data_delivery_20260821\
+输出: E:\A-触觉机器学习\safety_vtla_data_delivery_20260823\
   visual_prior\images\<object_id>\<原文件名>.png   (1847 张原始 RGB)
   visual_prior\objects.csv    (181 行, §1.1 必填字段 + 力值标签全字段)
   visual_prior\captures.csv   (1847 行, 缺失采集元数据留空不编造)
@@ -18,7 +18,7 @@ import shutil
 import struct
 
 ROOT = r"E:\A-触觉机器学习"
-PKG = os.path.join(ROOT, "safety_vtla_data_delivery_20260821")
+PKG = os.path.join(ROOT, "safety_vtla_data_delivery_20260823")
 VP = os.path.join(PKG, "visual_prior")
 IMG = os.path.join(VP, "images")
 

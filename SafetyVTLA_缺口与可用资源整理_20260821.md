@@ -67,7 +67,7 @@ RGB-D 视觉先验  ──>  初始 [F_min, F_max] 区间  ──>  PI0.5 策略
 - ~~把 csv 缺的 `volume_m3` / `density_kg_m3` / `dimensions_m` 用 ExpForce `Weight`（g）+ 同族尺寸估算补齐。~~ 已完成（0821，`enrich_thresholds_csv.py`）
 - ~~写按 `object_family_id` 分组的离线评测脚本，调 `predict_visual_grasp_force.py`，输出 per-family MAE 与 worst-case。~~ 基线版已完成（0821，`evaluate_visual_force_prior_offline.py`，类别均值 MAE 0.301N 待真实 predictor 超越）
 - ~~写到 `training_log/` 下遵守 docs/ 格式。~~ 已完成（0821，`training_log/visual_force_prior_offline_20260821.md`）
-- **第一批交付包已组装（0821）**：`safety_vtla_data_delivery_20260821/`（visual_prior/ A级格式：objects.csv 181 行 + captures.csv 1847 行 + splits.json 按族隔离切分 + 1847 张原图 + README + SHA-256 校验和，1.82GB），对应《数据要求 v1》§4 第一批第 1 项。缺失采集元数据（session/camera/timestamp/距离/视角/光照）已如实申报，未编造。
+- **第一批交付包已组装（0821）**：`safety_vtla_data_delivery_20260823/`（0823 由 20260821 改名，内容同日更新；visual_prior/ A级格式：objects.csv 181 行 + captures.csv 1847 行 + splits.json 按族隔离切分 + 1847 张原图 + README + SHA-256 校验和，1.82GB），对应《数据要求 v1》§4 第一批第 1 项。缺失采集元数据（session/camera/timestamp/距离/视角/光照）已如实申报，未编造。
 
 ### 4.2 数据层缺口（必须外部补）
 

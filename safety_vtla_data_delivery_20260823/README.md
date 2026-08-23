@@ -10,7 +10,7 @@ predictor 与 executor 保持 **disarmed**（数据要求 §0）。
 ## 1. 目录结构
 
 ```text
-safety_vtla_data_delivery_20260821/
+safety_vtla_data_delivery_20260823/
   README.md                 本文件
   checksums.sha256          全部文件 SHA-256
   visual_prior/
