@@ -29,8 +29,8 @@ __pycache__/
 *.7z
 project-tech-report/
 
-# 交付包（数据要求 v1 §5：不入 Git，压缩传输）
-safety_vtla_data_delivery_20260821/
+# 交付包（2026-08-23 起按用户指示入 Git 备份；图片与 RGB_dataset 字节一致由 Git 内容寻址去重；
+# 发送合作方时仍按数据要求 v1 §5 单独打 zip 传输）
 
 # 骨干权重缓存（.pth/.safetensors 超 100MB 限制，README 已附下载方式）
 dinov3_dual/model_cache/
