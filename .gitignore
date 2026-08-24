@@ -31,6 +31,9 @@ project-tech-report/
 
 # 交付包（2026-08-23 起按用户指示入 Git 备份；图片与 RGB_dataset 字节一致由 Git 内容寻址去重；
 # 发送合作方时仍按数据要求 v1 §5 单独打 zip 传输）
+# 2026-08-24 起仅跟踪最新交付包 20260824；旧包 20260823 本地保留
+# （resplit_v2_20260824.py 读其 splits.json 作 v1 对照基准），历史提交可找回
+safety_vtla_data_delivery_20260823/
 
 # 骨干权重缓存（.pth/.safetensors 超 100MB 限制，README 已附下载方式）
 dinov3_dual/model_cache/
@@ -56,6 +59,9 @@ datasets/cornell_grasping/
 features/
 rgb_features/
 *.npz.tmp
+
+# 背景替换增强图（augment_fragile.py 可重建, 1935张）
+ExpForce数据集/augmented/
 
 # 虚拟环境
 .venv/

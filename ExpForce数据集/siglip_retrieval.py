@@ -13,6 +13,10 @@ import json
 import os
 import sys
 
+E_LIB = r"E:\Lib\site-packages"
+if os.path.isdir(E_LIB) and E_LIB not in sys.path:
+    sys.path.insert(0, E_LIB)
+
 import numpy as np
 import torch
 from PIL import Image
@@ -22,8 +26,8 @@ _REPO_ROOT = os.path.abspath(os.path.join(_HERE, ".."))
 DATA_CSV = os.path.join(_REPO_ROOT, "ExpForce数据集", "07_ExpForce_安全抓力范围.csv")
 IMG_DIR = os.path.join(_REPO_ROOT, "ExpForce数据集", "ExpForce_images")
 REAL_DIR = os.path.join(_REPO_ROOT, "图像力预测模型", "real_images")
-CACHE_DIR = "/media/jesse/4AEE6803C369DAA3/safetyvtla_A1/features"
-MODEL_DIR = "/media/jesse/4AEE6803C369DAA3/safetyvtla_A1/model_cache/siglip-so400m-patch14-384"
+CACHE_DIR = os.path.join(_REPO_ROOT, "model_cache", "siglip_features")
+MODEL_DIR = os.path.join(_REPO_ROOT, "model_cache", "siglip-so400m-patch14-384")
 
 CLASSES = ["刚体", "柔性", "易碎"]
 PREFIX2CLS = {

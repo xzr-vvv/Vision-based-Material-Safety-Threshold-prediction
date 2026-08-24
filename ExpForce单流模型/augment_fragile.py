@@ -13,6 +13,10 @@ import csv
 import os
 import sys
 
+E_LIB = r"E:\Lib\site-packages"
+if os.path.isdir(E_LIB) and E_LIB not in sys.path:
+    sys.path.insert(0, E_LIB)
+
 import numpy as np
 from PIL import Image, ImageEnhance
 
@@ -20,7 +24,7 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 _REPO_ROOT = os.path.abspath(os.path.join(_HERE, ".."))
 DATA_CSV = os.path.join(_REPO_ROOT, "ExpForce数据集", "07_ExpForce_安全抓力范围.csv")
 IMG_DIR = os.path.join(_REPO_ROOT, "ExpForce数据集", "ExpForce_images")
-OUT_DIR = "/media/jesse/4AEE6803C369DAA3/safetyvtla_A1/augmented"
+OUT_DIR = os.path.join(_REPO_ROOT, "ExpForce数据集", "augmented")
 
 N_PER_OBJECT = 15   # 每物体变体数
 SEED = 42

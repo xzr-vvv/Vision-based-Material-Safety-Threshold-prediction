@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>260823 工作报告 · V-MaST</title>
+<style>
+:root {
+  --bg: #F5F6F9;
+  --bg2: #FFFFFF;
+  --ink: #1A1D26;
+  --muted: #5C6270;
+  --rule: #E2E5EC;
+  --accent: #3E4AD8;
+  --accent2: #0E9F6E;
+  --warn: #C77D0A;
+  --bad: #C0392B;
+  --accent-soft: #EEF0FC;
+  --ok-soft: #E9F7F0;
+  --warn-soft: #FCF4E6;
+  --bad-soft: #FBEDEA;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  background: var(--bg); color: var(--ink);
+  font-size: 15px; line-height: 1.75;
+}
+.mono { font-family: "Cascadia Code", Consolas, "SF Mono", monospace; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+/* ---------- 头部 ---------- */
+header.masthead {
+  background: linear-gradient(135deg, #232A63 0%, #3E4AD8 100%);
+  color: #FFFFFF; border-radius: 14px;
+  padding: 2.4rem 2.2rem; margin-bottom: 2rem;
+}
+header.masthead .kicker {
+  font-size: 0.78rem; letter-spacing: 0.18em; opacity: 0.75;
+  text-transform: uppercase; margin-bottom: 0.6rem;
+}
+header.masthead h1 { font-size: 1.9rem; font-weight: 700; letter-spacing: 0.02em; }
+header.masthead .sub { margin-top: 0.5rem; font-size: 0.95rem; opacity: 0.85; }
+header.masthead .meta {
+  margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: 1.6rem;
+  font-size: 0.82rem; opacity: 0.9;
+}
+header.masthead .meta span b { font-weight: 600; }
+
+/* ---------- 统计卡 ---------- */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem; margin-bottom: 2rem; }
+.stat {
+  background: var(--bg2); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1rem 1.1rem;
+}
+.stat .num { font-size: 1.7rem; font-weight: 700; color: var(--accent); line-height: 1.2; }
+.stat .num small { font-size: 0.85rem; font-weight: 500; color: var(--muted); }
+.stat .lbl { font-size: 0.78rem; color: var(--muted); margin-top: 0.25rem; }
+
+/* ---------- 章节 ---------- */
+section.chapter { margin-bottom: 2.2rem; }
+.ch-head {
+  display: flex; align-items: baseline; gap: 0.8rem;
+  border-bottom: 2px solid var(--accent); padding-bottom: 0.55rem; margin-bottom: 1.2rem;
+}
+.ch-head .idx {
+  font-size: 0.8rem; font-weight: 700; color: var(--accent);
+  letter-spacing: 0.08em;
+}
+.ch-head h2 { font-size: 1.22rem; font-weight: 700; }
+h3 { font-size: 1.0rem; font-weight: 700; margin: 1.4rem 0 0.6rem; color: var(--ink); }
+h3 .tag { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 20px; vertical-align: 2px; margin-left: 0.5rem; }
+.tag-ok { background: var(--ok-soft); color: var(--accent2); }
+.tag-no { background: var(--bad-soft); color: var(--bad); }
+.tag-warn { background: var(--warn-soft); color: var(--warn); }
+p { margin-bottom: 0.75rem; }
+p strong { font-weight: 600; color: var(--ink); }
+ul.tight { margin: 0.4rem 0 0.9rem 1.2rem; }
+ul.tight li { margin-bottom: 0.35rem; }
+
+/* ---------- 卡片/提示框 ---------- */
+.card {
+  background: var(--bg2); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.1rem 1.3rem; margin: 0.9rem 0;
+}
+.callout {
+  border-left: 4px solid var(--accent); background: var(--accent-soft);
+  border-radius: 0 8px 8px 0; padding: 0.9rem 1.2rem; margin: 1rem 0;
+  font-size: 0.92rem;
+}
+.callout.green { border-left-color: var(--accent2); background: var(--ok-soft); }
+.callout.amber { border-left-color: var(--warn); background: var(--warn-soft); }
+.callout.red { border-left-color: var(--bad); background: var(--bad-soft); }
+.callout b { font-weight: 700; }
+
+/* ---------- 表格 ---------- */
+.table-wrap { overflow-x: auto; max-height: 600px; overflow-y: auto; margin: 0.9rem 0; border: 1px solid var(--rule); border-radius: 10px; background: var(--bg2); }
+table { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 560px; }
+thead th {
+  text-align: left; font-weight: 700; font-size: 0.8rem; color: var(--muted);
+  background: #FAFBFD; padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid var(--rule); position: sticky; top: 0; z-index: 1;
+  white-space: nowrap;
+}
+tbody td { padding: 0.55rem 0.9rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+tbody tr:last-child td { border-bottom: none; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.ok { color: var(--accent2); font-weight: 600; }
+.no { color: var(--bad); font-weight: 600; }
+.wr { color: var(--warn); font-weight: 600; }
+.mut { color: var(--muted); }
+
+/* ---------- 覆盖率进度条 ---------- */
+.cov-row { display: flex; align-items: center; gap: 0.7rem; margin: 0.45rem 0; }
+.cov-row .name { width: 8.2rem; font-size: 0.82rem; color: var(--muted); flex-shrink: 0; }
+.cov-bar { flex: 1; height: 14px; background: #EDEFF4; border-radius: 7px; overflow: hidden; position: relative; }
+.cov-fill { height: 100%; border-radius: 7px; }
+.f-min { background: linear-gradient(90deg, #5A64E5, #3E4AD8); }
+.f-max { background: linear-gradient(90deg, #E8A33D, #C77D0A); }
+.cov-row .val { width: 5.2rem; font-size: 0.8rem; font-variant-numeric: tabular-nums; color: var(--ink); font-weight: 600; flex-shrink: 0; }
+.legend { display: flex; gap: 1.4rem; font-size: 0.78rem; color: var(--muted); margin-top: 0.6rem; }
+.legend .dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+
+/* ---------- 时间线 ---------- */
+.timeline { margin: 0.8rem 0 0.8rem 0; padding-left: 1.1rem; border-left: 2px solid var(--rule); }
+.tl-item { position: relative; padding: 0 0 0.9rem 1.1rem; }
+.tl-item::before {
+  content: ""; position: absolute; left: -1.75rem; top: 0.42rem;
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--accent); border: 2px solid var(--bg);
+}
+.tl-item .t { font-size: 0.78rem; color: var(--accent); font-weight: 700; }
+.tl-item .d { font-size: 0.9rem; }
+
+/* ---------- 文件清单 ---------- */
+.filelist td.path { font-family: Consolas, "Cascadia Code", monospace; font-size: 0.8rem; word-break: break-all; }
+
+footer {
+  margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--rule);
+  font-size: 0.78rem; color: var(--muted); line-height: 1.7;
+}
+@media (max-width: 768px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  header.masthead { padding: 1.8rem 1.4rem; }
+  header.masthead h1 { font-size: 1.5rem; }
+  body { font-size: 14px; }
+}
+@media print {
+  body { background: #FFFFFF; }
+  .wrap { max-width: 100%; padding: 0; }
+  section.chapter { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <div class="kicker">V-MaST · 基于视觉的材料安全阈值预测</div>
+  <h1>2026-08-23 项目工作报告</h1>
+  <div class="sub">力值数据挖掘收尾 · 单指力口径落地 · GitHub 全量同步 · A1 模型部署与本机复现 · v1-PG 方案定型</div>
+  <div class="meta">
+    <span><b>数据集</b>：181 物体 / 1847 图 / 103 族</span>
+    <span><b>仓库</b>：xzr-vvv / Vision-based-Material-Safety-Threshold-prediction</span>
+    <span><b>机器</b>：Windows 本机（CPU 推理）</span>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">2<small> 个</small></div><div class="lbl">新增文献实测 f_max（皮蛋 / 薄壳核桃）</div></div>
+  <div class="stat"><div class="num">44<small>/181</small></div><div class="lbl">f_max 总覆盖（新增单指列同步落地）</div></div>
+  <div class="stat"><div class="num">4<small> 次</small></div><div class="lbl">GitHub 提交推送（含 1.82GB 交付包入库）</div></div>
+  <div class="stat"><div class="num">77%<small> / 100%</small></div><div class="lbl">A1 融合本机复现：跨相机准确率 / 易碎召回</div></div>
+</div>
+
+<!-- ================= 1 ================= -->
+<section class="chapter">
+  <div class="ch-head"><span class="idx">01</span><h2>力值上界（f_max）文献挖掘：一批写入、一批清退、一批关闭</h2></div>
+
+  <p>延续 0822 启动的食品质构文献挖掘，今日完成食品侧与玻璃陶瓷侧的完整评估闭环。全部候选值均按既定四维标准（<strong>构型 × 方向 × 样本 × 指标</strong>）逐条核验加载方式，采用与既有 39 条一致的 ×2 两指合力换算口径。</p>
+
+  <h3>1.1 写入（2 个物体）<span class="tag tag-ok">通过评估</span></h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>物体</th><th>文献实测值（单接触）</th><th>两指合力 f_max</th><th>单指上限</th><th>判定依据</th></tr></thead>
+    <tbody>
+      <tr><td>皮蛋 FRA025</td><td class="num">15.59 N（赤道平板压缩破裂力）</td><td class="num">31.18 N</td><td class="num">15.59 N</td><td>TMS-PRO 刚性平板压缩整蛋、赤道方向、破裂力指标，60 枚样本；加载构型与两指平板指垫同构</td></tr>
+      <tr><td>薄壳核桃 FRA026</td><td class="num">52.41 N（整果缝向初次破裂力）</td><td class="num">104.82 N</td><td class="num">52.41 N</td><td>质构仪平行压板压整果、缝向（最弱方向）、最低含水率（最脆状态）；坚果行业标配加载方式</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>1.2 清退与更正（4 个物体）<span class="tag tag-no">审计修正</span></h3>
+  <ul class="tight">
+    <li><strong>删除 3 个柠檬类错误引用</strong>（E023 / E065 / SOF008）：原 force_map 引用的 326N 出自香橼（C. medica）<strong>果皮切块</strong>压缩数据——品种错配 + 切块≠整物，双重不符，按"宁缺毋假"原则删除，三物体回退为 classification-only。</li>
+    <li><strong>更正 FRA003 标签</strong>：f_max_basis 由"文献实测"更正为"文献近似"——GraspSense 数据实为 FEA 模型计算容许力，非实测。</li>
+  </ul>
+
+  <h3>1.3 关闭（咸鸭蛋 FRA051 三审维持不填）<span class="tag tag-warn">证据不足</span></h3>
+  <p>Galić 2019 双平行平板整蛋压缩数据本身合格（Pekin 鸭蛋赤道破裂力 36.11±3.66 N，n=20/方向），但随后挖出的<strong>腌制削弱证据</strong>否决了直接套用：郑华等 2012 对 56–66g 鲜鸭蛋 20% 盐水腌制 5 周前后同机对照，蛋壳强度 44.50→34.45 N，<strong>下降 27.5%（P&lt;0.05）</strong>。鲜蛋值用于腌制后物体会系统性高估约 27%，属危险方向；而"36.11×0.775"的修正属跨研究换算推断值，违反"f_max 必须实测"硬约束。结论：除非出现"腌制后咸鸭蛋整蛋 + 赤道 + 双平板压缩"直接实测，否则永久 classification-only。</p>
+
+  <h3>1.4 玻璃陶瓷餐具（27 个物体）定性关闭<span class="tag tag-no">无公开实测</span></h3>
+  <p>三轮系统挖掘（容器标准测试体系 → 学术文献 → 厂家 QC 数据）确认：玻璃/陶瓷容器标准测试项目为内压、机械冲击、热冲击、垂直载荷、跌落等，<strong>不存在横向静压（两指侧向夹持）实测项目</strong>；机器人领域亦无相关公开数据。GB/T 34254-2025 陶瓷把手牢固度分档力值为通过性规格而非侧壁压缩实测，已否决。该 27 个物体的 f_max 缺口定性为"只能自建侧压台架实测"。</p>
+
+  <div class="callout">附：Hugging Face Hub 全站排查确认<strong>不存在可用的物体级破坏力/安全抓力数据集</strong>——力值生态只存在于质构期刊与标准文献中，印证了文献挖掘路线的必要性；同时说明本项目的物体级安全力标签维度在公开数据中具有稀缺性。</div>
+</section>
+
+<!-- ================= 2 ================= -->
+<section class="chapter">
+  <div class="ch-head"><span class="idx">02</span><h2>单指力口径落地 + 力值来源一致性核查</h2></div>
+
+  <h3>2.1 背景：机械臂为单指力传感器</h3>
+  <p>用户确认机械臂仅单侧指垫装力传感器。两指准静态夹持下单指读数 = 单指法向力 F_single，而文献平板压缩破裂力恰为单侧受力语义——<strong>控制器比对基准应为单指值而非两指合力</strong>。此前 f_min 已有显式单指列，f_max 仅有合力列，存在"误用合力列 = 2 倍危险高估"的陷阱。</p>
+
+  <h3>2.2 改动（纯增量加列，零数值变更）</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>文件</th><th>新增列</th><th>填充数</th><th>规则</th></tr></thead>
+    <tbody>
+      <tr><td>RGB_dataset/labels.csv</td><td class="mono">f_max_single_finger_N</td><td class="num">44 物体</td><td rowspan="3">= 合力列 ÷ 2；39 个文献换算物体单指值恰好回等于文献原始单接触报告值（数学自洽）；3 个口径未确认 + 2 个 FEA 近似物体按 ÷2 后仍处保守方向</td></tr>
+      <tr><td>RGB_dataset/force_map.csv</td><td class="mono">f_max_single_N</td><td class="num">52 行</td></tr>
+      <tr><td>交付包 objects.csv</td><td class="mono">f_max_single_finger_N</td><td class="num">44 物体</td></tr>
+    </tbody>
+  </table></div>
+  <p>README §4 单位语义节同步写明"单指力传感器闭环控制器直接比对此列、误用合力列 = 2 倍危险高估"。校验：single == total/2 全部 PASS；交付包重建后规模不变（181 物体 / 1847 图 / 1851 校验和）。补丁脚本 <span class="mono">add_fmax_single_column.py</span> 可复现。</p>
+
+  <h3>2.3 力值来源一致性核查（回应用户质疑）</h3>
+  <p>针对"多个数据集来源是否存在同物体标定不一致"的疑问，编写 <span class="mono">check_force_source_consistency.py</span> 全库核查，结论：<strong>结构上不存在跨来源对撞</strong>。</p>
+  <ul class="tight">
+    <li>f_min 单一来源池：129 个 ExpForce 本物实测 + 20 个同型转移（<strong>复制</strong> ExpForce 值，物理上不可能与源冲突）；</li>
+    <li>f_max 单一来源池：42 个文献/国标实测换算 + 2 个 FEA 近似——与 f_min 是不同物理量，不构成竞争；ExpForce 从未测过破坏力，不存在"f_max 的 ExpForce 竞争值"；</li>
+    <li>历史"近似转移"行（YCB 系）均已在隔离区，181 库内核实为 0；</li>
+    <li>同族不同 f_min（12/103 族）为同平台不同品种的真实物理差异（如罗马番茄 2.0N vs 圣女果 0.5N），非标定冲突。</li>
+  </ul>
+
+  <h3>2.4 全数据集安全抓力窗口现状</h3>
+  <div class="card">
+    <div class="cov-row"><span class="name">轻脆（30）</span><div class="cov-bar"><div class="cov-fill f-min" style="width:36.7%"></div></div><span class="val">11 / 30</span></div>
+    <div class="cov-row"><span class="name"></span><div class="cov-bar"><div class="cov-fill f-max" style="width:23.3%"></div></div><span class="val">7 / 30</span></div>
+    <div class="cov-row"><span class="name">重脆（30）</span><div class="cov-bar"><div class="cov-fill f-min" style="width:60%"></div></div><span class="val">18 / 30</span></div>
+    <div class="cov-row"><span class="name"></span><div class="cov-bar"><div class="cov-fill f-max" style="width:6.7%"></div></div><span class="val">2 / 30</span></div>
+    <div class="cov-row"><span class="name">刚体（61）</span><div class="cov-bar"><div class="cov-fill f-min" style="width:100%"></div></div><span class="val">61 / 61</span></div>
+    <div class="cov-row"><span class="name"></span><div class="cov-bar"><div class="cov-fill f-max" style="width:0%"></div></div><span class="val">0 / 61</span></div>
+    <div class="cov-row"><span class="name">柔性（60）</span><div class="cov-bar"><div class="cov-fill f-min" style="width:98.3%"></div></div><span class="val">59 / 60</span></div>
+    <div class="cov-row"><span class="name"></span><div class="cov-bar"><div class="cov-fill f-max" style="width:58.3%"></div></div><span class="val">35 / 60</span></div>
+    <div class="legend">
+      <span><span class="dot" style="background:#3E4AD8"></span>f_min（下界，ExpForce 两指直接实测，强标签）</span>
+      <span><span class="dot" style="background:#C77D0A"></span>f_max（上界，文献换算/近似，弱先验）</span>
+    </div>
+  </div>
+  <ul class="tight">
+    <li>f_min 总覆盖 149/181（82%）；f_max 总覆盖 44/181（24%）；</li>
+    <li>刚体 f_max 0/61 属<strong>结构性空缺</strong>：破坏力普遍在夹爪力域之外（罐体轴向千牛级、玻璃容器垂直载荷国标 ≥4000N vs Robotiq 2F-85 满档 ~235N），安全上界由夹爪满档充当，物体级 f_max 无约束意义，按设计 classification-only；</li>
+    <li>易碎类 51 个空值是真正缺口：27 个玻璃陶瓷（需自建台架）+ 咸鸭蛋（已关闭）+ 脆零食（文献仅三点弯曲，加载方式不符）+ 莓果等；</li>
+    <li>已填 44 个中无一直接实测两指合力：39 个文献单接触实测 ×2 换算 + 3 个夹持语义实测（口径未确认，保守按合力）+ 2 个 FEA 近似。</li>
+  </ul>
+</section>
+
+<!-- ================= 3 ================= -->
+<section class="chapter">
+  <div class="ch-head"><span class="idx">03</span><h2>GitHub 同步：代码、数据与 1.82GB 交付包全部入库</h2></div>
+
+  <div class="timeline">
+    <div class="tl-item"><span class="t">提交 ecb71ff → xzr 分支</span><div class="d">9 个文件：labels.csv / force_map.csv（单指列 + 0823 审计批）、4 个可复现脚本（add_fmax_single_column / fill_fmax_batch_20260823 / list_missing_fmax / build 与 readme 构建器）、挖掘证据链文档 f_max文献挖掘与审计_20260823.md（自 _lit_tmp 移入正式位置）；同步扩充 .gitignore（_lit_tmp/、*.bak）。</div></div>
+    <div class="tl-item"><span class="t">提交 4fb69ce + 916e518 → 交付包整体入库</span><div class="d">应用户要求，safety_vtla_data_delivery_20260823/（用户已由 20260821 改名）1.82GB 全量推送；同步更新两个构建脚本的 PKG 路径、包内 README 目录块及缺口文档/阶段报告引用。Git 内容寻址对 1847 张与 RGB_dataset 字节一致的图片自动去重，<strong>实际仅推约 2MB（11 个对象），仓库体积几乎零增长</strong>。交付包备份策略由"仅 zip 传输"升级为"Git 备份 + zip 传输"双轨。</div></div>
+  </div>
+
+  <div class="callout amber">工程经验：GitHub 直连被阻断时，<span class="mono">git -c http.proxy=http://127.0.0.1:7892 push</span> 走本地代理成功；此经验已记入项目记忆。当前工作区干净，main 分支已含全部数据工作成果。</div>
+</section>
+
+<!-- ================= 4 ================= -->
+<section class="chapter">
+  <div class="ch-head"><span class="idx">04</span><h2>A1 域路由融合模型：Windows 本机部署与复现</h2></div>
+
+  <p>应用户要求从 GitHub main 分支读取并部署最新模型。发现合作方（jesse）已于 0822 凌晨将 <strong>A1 域路由融合架构</strong>合并入 main（视觉模型 E × SigLIP 检索 + 域路由器），此即当前仓库唯一在册模型。代码本地已有，缺两项权重：模型 E 权重（.pth 被 gitignore，需本机重训）与 SigLIP-So400m（需下载）。</p>
+
+  <h3>4.1 部署过程</h3>
+  <ul class="tight">
+    <li><strong>环境</strong>：安装 transformers 5.15.1（SigLIP 必需，清华镜像源）；确认 torch 2.13 CPU 版可用（PYTHONPATH 注入 E:\Lib\site-packages）；</li>
+    <li><strong>Windows 适配</strong>：修复 5 个脚本的 Linux 硬编码路径（/media/jesse/... → 仓库相对路径）+ 4 个入口脚本补 E 盘库注入，两机（Linux 合作方 / Windows 本机）现跑同一份代码；</li>
+    <li><strong>SigLIP 权重</strong>：自 ModelScope 下载 thomas/siglip-so400m-patch14-384 完整模型 3.51GB（期间两次网络中断均以 curl 断点续传恢复，终验字节数 3,511,950,624）；该模型即 PaliGemma-3b 视觉塔同源权重，含文本塔；</li>
+    <li><strong>增强数据</strong>：生成全类背景替换增强图 1935 张（129 物体 × 15 变体），已加 .gitignore（可重建）；</li>
+    <li><strong>模型 E 训练</strong>：本机 CPU 重训（同脚本、同数据、同 seed=42），34.9 分钟，早停于 epoch 24（最优 epoch 9）。</li>
+  </ul>
+
+  <h3>4.2 本机复现成绩 vs jesse 原始报告</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>策略</th><th class="num">同相机 25 张</th><th class="num">跨相机 30 张</th><th class="num">跨相机易碎召回</th></tr></thead>
+    <tbody>
+      <tr><td>visual（模型 E 单独）</td><td class="num">96% <span class="mut">/ jesse 96%</span></td><td class="num">33% <span class="mut">/ 47%</span></td><td class="num">20% <span class="mut">/ 0%</span></td></tr>
+      <tr><td>retrieve（检索单独）</td><td class="num">88% <span class="mut">/ 88%</span></td><td class="num ok">77% <span class="mut">/ 77%</span></td><td class="num ok">100% <span class="mut">/ 100%</span></td></tr>
+      <tr><td><strong>routed（A1 最终形态）</strong></td><td class="num wr">92% <span class="mut">/ 100%</span></td><td class="num ok">77% <span class="mut">/ 77%</span></td><td class="num ok">100% <span class="mut">/ 100%</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="callout green"><b>核心结论逐字复现：</b>跨相机列（77% / 易碎召回 100%）与 jesse 完全一致——routed 域外走检索，该路径只依赖 SigLIP 官方权重 + 129 物体索引，与重训的模型 E 无关。A1 的核心主张"检索把跨相机易碎召回从 0% 救回 100%"在本机成立。</div>
+
+  <div class="callout red"><b>诚实披露（复现 ≠ 原权重）：</b>模型 E 为本机 CPU 重训而非 jesse 原权重（仓库不含 .pth），训练轨迹差异 + 25/30 张小评测集噪声导致同相机 92% vs 100%、visual 跨相机 33% vs 47%。两套数字应分开引用、永不混用；如需 bit 级一致，需向 jesse 索取原 expforce_hier_aug_all.pth（44.6MB）替换重跑（约 10 分钟）。</div>
+
+  <h3>4.3 部署产出</h3>
+  <ul class="tight">
+    <li><span class="mono">docs/A1模型Windows部署指南_20260823.md</span>：权重获取（ModelScope 下载 + 本机训练命令）、5 种运行方式、力值语义（单指 ÷2 对接控制器）、已知限制与故障排查；</li>
+    <li>三条立即可用命令：单图快速预测 / A1 完整融合评测（CPU 约 15 分钟）/ 模型 E 跨相机单独评测。</li>
+  </ul>
+</section>
+
+<!-- ================= 5 ================= -->
+<section class="chapter">
+  <div class="ch-head"><span class="idx">05</span><h2>v1-PG 方案定型与评测协议决策</h2></div>
+
+  <h3>5.1 基座约束确认 → v1-PG 单基座方案</h3>
+  <p>用户明确 <strong>PaliGemma（π0.5 基座）为既定基座</strong>，v1 方案据此收敛为单基座架构（SigLIP-So400m 即 PaliGemma 视觉塔，权重已就位）：</p>
+  <ul class="tight">
+    <li><strong>路 1 · 监督轻头</strong>：冻结 1152 维图像嵌入上训 L1 易碎门控（召回优先）+ L2 四叶分类 + 叶内 f_min 回归（149 个实测点），可做保形校准；</li>
+    <li><strong>路 2 · 零样本文本提示</strong>（新增能力）：PaliGemma 文本塔编码四叶类提示词与图像嵌入比对，零训练语义先验，域漂移鲁棒；</li>
+    <li><strong>路 3 · k-NN 检索兜底</strong>：A1 已验证组件平移（跨相机 77% / 易碎召回 100%），181 物体质心索引；</li>
+    <li>三路融合权重在 36 校准物体上扫描；多视角聚合（15 视角概率平均 + 分歧度作不确定度）；f_max 不回归、分类后查表（44 个弱先验不足以支撑回归，避免学出虚假精度）；</li>
+    <li>DINOv2 降级为论文消融对照（"单基座是否足够"需要对照实验回答），永不进部署路径。</li>
+  </ul>
+
+  <h3>5.2 评测协议：混合协议（5 折族分组 CV + 锁死 hold-out）</h3>
+  <p>评估"5 折交叉验证 vs 常规划分"时暴露现行单次切分的统计缺陷——<strong>测试集轻脆仅 1 个物体、易碎合计 9 个</strong>（9/9 召回的 95% 置信区间仍宽达 [66%, 100%]；校准集重脆仅 3 个）。结论与决策依据：</p>
+  <ul class="tight">
+    <li><strong>纯 k 折不能当最终成绩</strong>：每个物体都会在某折被训过，无"从未见过"数据，安全系统认证必须有锁死 hold-out；</li>
+    <strong></strong>
+    <li><strong>纯单次划分统计底气不足</strong>：181 物体规模下单次 15% 切分对易碎召回的估计天然脆弱；</li>
+    <li><strong>混合协议</strong>：开发池（train+calibration 合并 147 物体 / 82 族）按族分组 5 折分层 CV——易碎合计 51 次评估机会、轻脆（9 族）每折必有、报 mean±std；定型后全量重训 + 保形校准；34 物体测试集只碰一次、报数带置信区间；</li>
+    <li><strong>k=5 论证</strong>：硬约束 k≤9（每折验证集须含轻脆）× 软约束 k≤7（每折考卷 ≥20 物体）交叉点；4 折为合法备选（考卷更厚 37 物体）、7 折增训练量，k 的选择属约定问题，底线不变：族分组 + 分层四叶 + 测试集锁死。可选增强：5 折 × 3 随机种子（成本 +60%，可分离训练随机性）。</li>
+  </ul>
+
+  <div class="callout amber"><b>待用户拍板（测试集尚未被任何评测接触，重切窗口仍合法）</b>：① 是否重新分层切分（测试集强制 ≥3 个轻脆族，需重建 splits.json 与交付包）——倾向重切；② 是否启动 v1-PG 特征预计算（1847 张 SigLIP 嵌入，CPU 约 2 小时后台，跑完即出三路消融表）；③ 是否向 jesse 索取模型 E 原权重做 bit 级对照。一旦首次测试评测发生，切分永久冻结。</div>
+</section>
+
+<!-- ================= 6 ================= -->
+<section class="chapter">
+  <div class="ch-head"><span class="idx">06</span><h2>今日产出文件清单</h2></div>
+  <div class="table-wrap filelist"><table>
+    <thead><tr><th>文件</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td class="path">RGB_dataset/labels.csv</td><td>数据</td><td>新增 f_max_single_finger_N 列；皮蛋/核桃填充；柠檬类错误值清退</td></tr>
+      <tr><td class="path">RGB_dataset/force_map.csv</td><td>数据</td><td>新增 f_max_single_N 列；同批审计修正与留痕</td></tr>
+      <tr><td class="path">safety_vtla_data_delivery_20260823/</td><td>交付包</td><td>重建（含单指列），已整体入库 GitHub</td></tr>
+      <tr><td class="path">数据采集准备/add_fmax_single_column.py</td><td>脚本</td><td>单指列补丁，可复现</td></tr>
+      <tr><td class="path">数据采集准备/fill_fmax_batch_20260823.py</td><td>脚本</td><td>0823 审计批写入（皮蛋/核桃/柠檬清退/FRA003 更正）</td></tr>
+      <tr><td class="path">数据采集准备/list_missing_fmax.py</td><td>脚本</td><td>缺 f_max 物体盘点</td></tr>
+      <tr><td class="path">数据采集准备/check_force_source_consistency.py</td><td>脚本</td><td>力值来源一致性全库核查</td></tr>
+      <tr><td class="path">数据采集准备/f_max文献挖掘与审计_20260823.md</td><td>文档</td><td>三轮挖掘证据链（皮蛋/核桃/咸鸭蛋/玻璃陶瓷/HF 排查全程）</td></tr>
+      <tr><td class="path">docs/A1模型Windows部署指南_20260823.md</td><td>文档</td><td>A1 部署完整指南</td></tr>
+      <tr><td class="path">ExpForce单流模型/expforce_hier_aug_all.pth</td><td>权重</td><td>模型 E 本机重训（44.6MB，不入 git）</td></tr>
+      <tr><td class="path">model_cache/siglip-so400m-patch14-384/</td><td>权重</td><td>SigLIP 完整模型 3.51GB（含文本塔，不入 git）</td></tr>
+      <tr><td class="path">5 个脚本 Windows 路径修复</td><td>代码</td><td>siglip_retrieval / fuse_visual_retrieval / train_expforce_hier / augment_fragile / eval_cross_camera_hier</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p><b>报告说明</b>：本报告由项目助手整理，记录 2026-08-23 全天工作（部分方案讨论延伸至次日凌晨）。所有数字取自当日实际执行结果；本机复现与 jesse 原始结果的差异已如实披露，引用时请分开标注口径。</p>
+  <p><b>关键文献</b>：皮蛋 TMS-PRO 平板压缩（湖北神丹，60 枚）· 薄壳核桃整果静压（坚果行业标配加载）· Galić 2019《JCEA》20(4):1099-1110 鸭蛋三轴压缩 · 郑华等 2012《食品与发酵工业》38(2):111-115 咸蛋腌制蛋壳强度对照 · GB/T 34254-2025 陶瓷把手牢固度。</p>
+  <p>V-MaST 项目组 · 2026-08-23</p>
+</footer>
+
+</div>
+</body>
+</html>

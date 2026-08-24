@@ -7,7 +7,7 @@ import os
 import collections
 
 ROOT = r"E:\A-触觉机器学习"
-PKG = os.path.join(ROOT, "safety_vtla_data_delivery_20260823")
+PKG = os.path.join(ROOT, "safety_vtla_data_delivery_20260824")
 VP = os.path.join(PKG, "visual_prior")
 
 
@@ -36,6 +36,9 @@ README = f"""# SafetyVTLA 第一批数据交付（A 级 visual_prior）
 交付日期：2026-08-21（2026-08-23 修订：删除 3 个柠檬错误 f_max 引用、新增皮蛋/薄壳核桃
 2 个食品质构文献实测 f_max、更正 FRA003 f_max 标签"文献实测"→"文献近似"；同日新增
 f_max_single_finger_N 单指列供单指力传感器控制器直接比对，详见 §4）
+（2026-08-24 修订：切分升级 v2——测试集分叶配额重切：轻脆 test 1族/1物→3族/8物、
+重脆 calibration 1族/3物→3族/11物，修复召回分辨率与校准厚度两个统计缺陷，
+重切发生在任何测试评测之前；同日新增开发池 5 折交叉验证切分，详见 §2）
 交付等级：**A 级（离线视觉先验）**。B/C 级（在线 shadow / 真机闭环）所需数据未包含，
 predictor 与 executor 保持 **disarmed**（数据要求 §0）。
 构建脚本：`数据采集准备/build_delivery.py`（可复现）；比对脚本：`check_flag_consistency.py`。
@@ -43,7 +46,7 @@ predictor 与 executor 保持 **disarmed**（数据要求 §0）。
 ## 1. 目录结构
 
 ```text
-safety_vtla_data_delivery_20260823/
+safety_vtla_data_delivery_20260824/
   README.md                 本文件
   checksums.sha256          全部文件 SHA-256
   visual_prior/
@@ -63,9 +66,24 @@ safety_vtla_data_delivery_20260823/
 | Exp-Force 物体 | 129 个全部保留（其中 62 个单图物体）|
 | 切分 | train {splits['object_counts']['train']} 物体/{splits['image_counts']['train']} 图，calibration {splits['object_counts']['calibration']}/{splits['image_counts']['calibration']}，test {splits['image_counts']['test'] and splits['object_counts']['test']}/{splits['image_counts']['test']} |
 
-切分方法：md5(family) 确定性哈希 70/15/15，并强制每个 split 覆盖全部 4 个叶类
-（轻脆/重脆/刚体/柔性）。**同一物体、同一族的所有图片必然同 split，不按图片随机切分**
-（数据要求 §1.2/§1.3）。无采集 session 元数据，故仅按族隔离。
+切分方法（**v2，20260824，分叶配额确定性切分**）：易碎两叶（轻脆/重脆）按
+md5(family) 序配额发牌（test=3族/calibration=3族）+确定性换防（校准集叶内物体数
+不得大于训练集，防止大族淤积）；刚体/柔性小族优先凑物体目标（test≥9物/calib≥9物），
+大族留给 train；强制每个 split 覆盖全部 4 个叶类（轻脆/重脆/刚体/柔性）。
+**同一物体、同一族的所有图片必然同 split，不按图片随机切分**（数据要求 §1.2/§1.3）。
+无采集 session 元数据，故仅按族隔离。
+
+- v1（20260821，md5 哈希 70/15/15）因测试集轻脆仅 1族/1物（轻脆召回分辨率只有
+  0%/100% 两种取值）、校准集重脆仅 1族/3物（保形校准/门控阈值标定偏薄）而重切，
+  **重切发生在任何测试评测之前**（splits.json 的 history 字段留痕）。
+- 测试集易碎两叶超额采样（轻脆 ~27%/重脆 ~23% 物体）是有意为之：换取该叶召回的
+  族级分辨率；代价 = 训练端易碎样本变薄，由开发池 5 折交叉验证补偿评估。
+- **开发池 5 折 CV**（`RGB_dataset/cv5_dev_pool.json`）：开发池 = v2 train+calibration
+  = 79族/146物/1420图，按族分组 5 折，每折验证集必含全部 4 叶，附逐物体
+  object_to_fold 映射。开发期选型/调参只用 5 折 CV（报 mean±std）；
+  **最终认证只用本包 splits.json 的 test split，只碰一次**。
+- 混合族（brittle_snack=11轻脆+2刚体、thin_wall_plastic=1轻脆+2柔性）整族迁移，
+  异叶物体随族搭车，各统计按物体真实叶类计数。
 
 ## 3. 数据来源与许可证
 

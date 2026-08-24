@@ -23,6 +23,10 @@ import time
 from collections import Counter
 from math import cos, pi
 
+E_LIB = r"E:\Lib\site-packages"
+if os.path.isdir(E_LIB) and E_LIB not in sys.path:
+    sys.path.insert(0, E_LIB)
+
 import torch
 import torch.nn as nn
 from PIL import Image

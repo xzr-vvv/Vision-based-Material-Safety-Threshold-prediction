@@ -19,6 +19,10 @@ import os
 import re
 import sys
 
+E_LIB = r"E:\Lib\site-packages"
+if os.path.isdir(E_LIB) and E_LIB not in sys.path:
+    sys.path.insert(0, E_LIB)
+
 import numpy as np
 import torch
 from PIL import Image
