@@ -7,6 +7,9 @@ import os
 import re
 import sys
 
+E_LIB = r"E:\Lib\site-packages"
+if os.path.isdir(E_LIB) and E_LIB not in sys.path:
+    sys.path.insert(0, E_LIB)
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _REPO_ROOT = os.path.abspath(os.path.join(_HERE, ".."))
 sys.path.insert(0, os.path.join(_REPO_ROOT, "ExpForce单流模型"))

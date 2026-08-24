@@ -1,0 +1,230 @@
+{
+  "method": "v2 分叶配额确定性切分(20260824): 易碎两叶(轻脆/重脆)按 md5 序配额发牌(test=3族/calib=3族)+确定性换防(校准集叶内物体数不得大于训练集); 刚体/柔性小族优先凑物体目标(test≥9物/calib≥9物)大族留训练; 整族划入永不拆族。v1(20260821)=md5(family)哈希70/15/15+四叶覆盖修正, 因测试集轻脆仅1族/1物体(轻脆召回分辨率只有0%/100%)、校准集重脆仅1族/3物体而重切; 重切发生在任何测试评测之前。开发池(train+calibration)另有5折交叉验证切分: RGB_dataset/cv5_dev_pool.json(开发期选型用, 最终认证只用本文件 test)",
+  "rule": "同一物体/同一族的所有图片必然进入同一 split; 不按图片随机切分",
+  "quota_spec": {
+    "family_quota": {
+      "轻脆": {
+        "test": 3,
+        "calibration": 3
+      },
+      "重脆": {
+        "test": 3,
+        "calibration": 3
+      }
+    },
+    "object_target": {
+      "刚体": {
+        "test": 9,
+        "calibration": 9
+      },
+      "柔性": {
+        "test": 9,
+        "calibration": 9
+      }
+    },
+    "family_order": "md5(family) hex 升序(易碎叶) / (族物体数,md5)升序(刚体柔性)",
+    "rebalance": "易碎叶: calib叶内物体数>train时, calib最大族↔train最小族"
+  },
+  "mixed_families": {
+    "brittle_snack": {
+      "轻脆": 11,
+      "刚体": 2
+    },
+    "thin_wall_plastic": {
+      "柔性": 2,
+      "轻脆": 1
+    }
+  },
+  "splits": {
+    "train": [
+      "5v_power_adapter",
+      "7up_tropical_soda",
+      "apple",
+      "apple_macbook_power_adapter",
+      "bell_pepper",
+      "black_chocolate_candy_ball",
+      "blackberry",
+      "brittle_snack",
+      "brittle_stationery",
+      "ceramic_decor",
+      "ceramic_teapot",
+      "cerave_moisturizing_lotion",
+      "cheezit_crackers_box",
+      "clorox_toilet_bleach_cleaner_bottle",
+      "crest_3d_white_toothpaste",
+      "diet_coke_can",
+      "duct_tape_roll",
+      "generic_ac_power_adapter",
+      "generic_phone_charger_adapter",
+      "glass_bowl",
+      "glass_decor",
+      "glass_stemware",
+      "goodbye_stress_gummies",
+      "granulated_sugar",
+      "grape",
+      "green_power_bank",
+      "head_shoulders_shampoo_bottle",
+      "heb_pink_salt_refill",
+      "heb_texas_steak_seasoning",
+      "lime",
+      "little_debbie_swiss_rolls_box",
+      "marshmallow",
+      "monster_energy_drink",
+      "morton_salt_container",
+      "muffin_mix_box",
+      "multivitamin_bottle",
+      "natural_brittle",
+      "nutella_jar",
+      "oneplus_phone_charger_adapter",
+      "orange",
+      "oxiclean_container",
+      "oxiclean_stain_remover",
+      "plastic_shot_cup",
+      "pringles_can",
+      "protein_shaker_bottle",
+      "rice_cracker",
+      "starkist_tuna_can",
+      "sticky_lint_roller",
+      "strawberry",
+      "sunkist_orange_soda",
+      "supplement_bottle_fish_oil",
+      "sweet_bean_paste",
+      "tabletop_mobile_phone_stand",
+      "tomato",
+      "tv_remote_control",
+      "umbrella"
+    ],
+    "calibration": [
+      "ceramic_cup",
+      "gingerbread",
+      "glass_bottle",
+      "glass_tableware",
+      "grissini",
+      "handheld_power_drill",
+      "heb_vitamins_melatonin_5_mg_gummies_strawberry",
+      "lemon",
+      "mandarin",
+      "medium_paper_cup",
+      "olly_sleep_melatonin_gummies",
+      "orange_drinking_straw",
+      "peeler",
+      "power_adapter",
+      "raspberry",
+      "seaweed_snack_package",
+      "skippy_creamy_peanut_butter",
+      "spam_canned_meat",
+      "supplement_bottle_coq10",
+      "thin_wall_paper",
+      "wafer_cone",
+      "white_chocolate_candy_ball",
+      "yellow_drinking_straw"
+    ],
+    "test": [
+      "banana",
+      "barbasol_shaving_cream",
+      "blue_drinking_straw",
+      "blueberry",
+      "ceramic_bowl",
+      "ceramic_tableware",
+      "egg",
+      "gatsby_hair_wax",
+      "glass_cup",
+      "grapefruit",
+      "green_pear",
+      "magic_tape_roll",
+      "medium_plastic_cup",
+      "oreo_thin_cookie_pack",
+      "plastic_mug",
+      "red_bull_can",
+      "red_plastic_cup",
+      "small_bean_paste_tub",
+      "small_paper_cup",
+      "thin_wall_metal",
+      "thin_wall_plastic",
+      "tomato_soup_can",
+      "toothpaste_box",
+      "yellow_mustard_bottle"
+    ]
+  },
+  "object_counts": {
+    "train": 113,
+    "calibration": 33,
+    "test": 35
+  },
+  "image_counts": {
+    "train": 1065,
+    "calibration": 355,
+    "test": 427
+  },
+  "leaf_class_coverage": {
+    "train": [
+      "刚体",
+      "柔性",
+      "轻脆",
+      "重脆"
+    ],
+    "calibration": [
+      "刚体",
+      "柔性",
+      "轻脆",
+      "重脆"
+    ],
+    "test": [
+      "刚体",
+      "柔性",
+      "轻脆",
+      "重脆"
+    ]
+  },
+  "per_leaf_split_stats": {
+    "轻脆|train": {
+      "families": 4,
+      "objects": 19
+    },
+    "轻脆|calibration": {
+      "families": 3,
+      "objects": 3
+    },
+    "轻脆|test": {
+      "families": 3,
+      "objects": 8
+    },
+    "重脆|train": {
+      "families": 5,
+      "objects": 12
+    },
+    "重脆|calibration": {
+      "families": 3,
+      "objects": 11
+    },
+    "重脆|test": {
+      "families": 3,
+      "objects": 7
+    },
+    "刚体|train": {
+      "families": 38,
+      "objects": 43
+    },
+    "刚体|calibration": {
+      "families": 9,
+      "objects": 9
+    },
+    "刚体|test": {
+      "families": 9,
+      "objects": 9
+    },
+    "柔性|train": {
+      "families": 9,
+      "objects": 39
+    },
+    "柔性|calibration": {
+      "families": 8,
+      "objects": 10
+    },
+    "柔性|test": {
+      "families": 9,
+      "objects": 11
+    }
+  },
+  "notes": "训练/校准/测试互不共享任何 object_family_id; 单图物体(62个)已包含; 混合族(brittle_snack=11轻脆+2刚体, thin_wall_plastic=1轻脆+2柔性)整体迁移, 异叶物体随族搭车, 各统计按物体真实叶类计数; 测试集易碎两叶超额采样(~23-27%物体)以换取该叶召回的族级分辨率"
+}

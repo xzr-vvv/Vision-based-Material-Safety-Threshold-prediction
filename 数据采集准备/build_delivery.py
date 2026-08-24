@@ -2,7 +2,7 @@
 r"""组装 SafetyVTLA 第一批交付包 (A级 visual_prior)
 按 SAFETYVTLA_DATA_REQUIREMENTS_V1.md §1.1 目录/字段, §4 第一批, §5 结构, §6 自检。
 
-输出: E:\A-触觉机器学习\safety_vtla_data_delivery_20260823\
+输出: E:\A-触觉机器学习\safety_vtla_data_delivery_20260824\
   visual_prior\images\<object_id>\<原文件名>.png   (1847 张原始 RGB)
   visual_prior\objects.csv    (181 行, §1.1 必填字段 + 力值标签全字段)
   visual_prior\captures.csv   (1847 行, 缺失采集元数据留空不编造)
@@ -18,7 +18,7 @@ import shutil
 import struct
 
 ROOT = r"E:\A-触觉机器学习"
-PKG = os.path.join(ROOT, "safety_vtla_data_delivery_20260823")
+PKG = os.path.join(ROOT, "safety_vtla_data_delivery_20260824")
 VP = os.path.join(PKG, "visual_prior")
 IMG = os.path.join(VP, "images")
 
@@ -59,25 +59,17 @@ def main():
             "note": r["note"], "n": 0})
         d["n"] += 1
 
-    # ---- 切分: 按统一族 md5 确定性哈希 70/15/15, 保证每个 split 覆盖全部 L2 叶类 ----
     fam2objs = {}
     for oid, d in objs.items():
         fam2objs.setdefault(d["family"], []).append(oid)
-    fam2leaf = {f: objs[v[0]]["leaf"] for f, v in fam2objs.items()}
 
-    def fam_bucket(f):
-        h = int(hashlib.md5(f.encode("utf-8")).hexdigest()[:8], 16) % 100
-        return "train" if h < 70 else ("calibration" if h < 85 else "test")
-
-    fam2split = {f: fam_bucket(f) for f in fam2objs}
-    moved = []
-    for sp in ("train", "calibration", "test"):
-        for leaf in ("轻脆", "重脆", "刚体", "柔性"):
-            if not any(fam2leaf[f] == leaf for f, s in fam2split.items() if s == sp):
-                donors = [f for f, s in fam2split.items() if s != sp and fam2leaf[f] == leaf]
-                donor = min(donors, key=lambda f: len(fam2objs[f]))
-                fam2split[donor] = sp
-                moved.append((donor, leaf, sp))
+    # ---- 切分: 读取 v2 分叶配额切分 (resplit_v2_20260824.py 生成) ----
+    # v2: 易碎两叶 md5 序配额发牌(test/calib 各3族)+换防; 刚体/柔性小族优先凑目标;
+    #     v1(20260821 md5哈希)因测试集轻脆仅1族/1物体而重切(任何测试评测之前)
+    with open(os.path.join(ROOT, "RGB_dataset", "splits_v2.json"), encoding="utf-8") as f:
+        splits_v2 = json.load(f)
+    fam2split = {fam: sp for sp, fams in splits_v2["splits"].items() for fam in fams}
+    assert set(fam2split) == set(fam2objs), "splits_v2.json 族集合与 labels.csv 不一致"
     obj2split = {oid: fam2split[d["family"]] for oid, d in objs.items()}
 
     # ---- objects.csv ----
@@ -230,17 +222,26 @@ def main():
     sp_objs = {sp: sum(1 for o, s in obj2split.items() if s == sp) for sp in sp_fams}
     sp_imgs = {sp: sum(1 for c in crows if c["split"] == sp) for sp in sp_fams}
     splits_doc = {
-        "method": ("按 object_family_id 隔离的确定性切分(md5(family) 70/15/15), "
-                   "并强制每个 split 覆盖全部 4 个 L2 叶类(轻脆/重脆/刚体/柔性); "
-                   "无采集 session 元数据, 故仅按族隔离"),
+        "method": ("v2 分叶配额确定性切分(20260824): 易碎两叶(轻脆/重脆)按 md5 序配额发牌"
+                   "(test=3族/calib=3族)+确定性换防(校准集叶内物体数不得大于训练集); "
+                   "刚体/柔性小族优先凑物体目标(test≥9物/calib≥9物)大族留训练; 整族划入永不拆族。"
+                   "v1(20260821)=md5(family)哈希70/15/15+四叶覆盖修正, 因测试集轻脆仅1族/1物体"
+                   "(轻脆召回分辨率只有0%/100%)、校准集重脆仅1族/3物体而重切; "
+                   "重切发生在任何测试评测之前。开发池(train+calibration)另有5折交叉验证切分: "
+                   "RGB_dataset/cv5_dev_pool.json(开发期选型用, 最终认证只用本文件 test)"),
         "rule": "同一物体/同一族的所有图片必然进入同一 split; 不按图片随机切分",
-        "coverage_fixes": [{"family": f, "leaf": leaf, "moved_to": sp} for f, leaf, sp in moved],
+        "quota_spec": splits_v2.get("quota_spec"),
+        "mixed_families": splits_v2.get("mixed_families"),
         "splits": sp_fams,
         "object_counts": sp_objs,
         "image_counts": sp_imgs,
-        "leaf_class_coverage": {sp: sorted({fam2leaf[f] for f in fams})
-                                for sp, fams in sp_fams.items()},
-        "notes": "训练/校准/测试互不共享任何 object_family_id; 单图物体(62个)已包含",
+        "leaf_class_coverage": {sp: sorted({d["leaf"] for oid, d in objs.items()
+                                            if obj2split[oid] == sp}) for sp in sp_fams},
+        "per_leaf_split_stats": splits_v2.get("per_leaf_split_stats"),
+        "notes": ("训练/校准/测试互不共享任何 object_family_id; 单图物体(62个)已包含; "
+                  "混合族(brittle_snack=11轻脆+2刚体, thin_wall_plastic=1轻脆+2柔性)整体迁移, "
+                  "异叶物体随族搭车, 各统计按物体真实叶类计数; "
+                  "测试集易碎两叶超额采样(~23-27%物体)以换取该叶召回的族级分辨率"),
     }
     with open(os.path.join(VP, "splits.json"), "w", encoding="utf-8") as f:
         json.dump(splits_doc, f, ensure_ascii=False, indent=2)
